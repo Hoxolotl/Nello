@@ -9,20 +9,14 @@ project:CTX-20261208-P9JHG-1
     a sd:ProjectContext ;
     dcterms:identifier "CTX-20261208-P9JHG-1" ;
     sd:repositoryPath ".spiral/project-context.md" ;
-    sd:status sd:Active .
-
-# When a versioned local/pinned culture profile is intentionally active, add for example:
-#
-#    sd:adoptsCulture [
-#        a sd:ArtifactReference ;
-#        sd:artifact project:CUL-YYYYMMDD-WORKSPACE-N ;
-#        sd:gitCommit "FULL_COMMIT_HASH"
-#    ] .
-
-# When an exact warning-profile version is intentionally active, add for example:
-#
-#    sd:adoptsWarningProfile [
-#        a sd:ArtifactReference ;
-#        sd:artifact project:WPF-YYYYMMDD-WORKSPACE-N ;
-#        sd:gitCommit "FULL_COMMIT_HASH"
-#    ] .
+    sd:status sd:Active ;
+    sd:adoptsCulture [
+        a sd:ArtifactReference ;
+        sd:artifact project:CUL-20261208-P9JHG-2 ;
+        sd:gitCommit "7433999573ffb9ef2649d1afbd01547bec95fd65"
+    ] ;
+    sd:adoptsWarningProfile [
+        a sd:ArtifactReference ;
+        sd:artifact project:WPF-20261208-P9JHG-3 ;
+        sd:gitCommit "7433999573ffb9ef2649d1afbd01547bec95fd65"
+    ] .
