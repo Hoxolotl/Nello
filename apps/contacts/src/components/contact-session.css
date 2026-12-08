@@ -1,0 +1,11 @@
+@layer page {
+  .swb-contact-details {
+    display: flex;
+    flex-direction: column;
+  }
+  .swb-contact-profile {
+    flex: 1;
+    min-height: 0;
+    overflow: auto;
+  }
+}

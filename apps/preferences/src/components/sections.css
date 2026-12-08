@@ -1,0 +1,5 @@
+@layer page {
+  .muze-solid-preferences-settings {
+    min-inline-size: 0;
+  }
+}

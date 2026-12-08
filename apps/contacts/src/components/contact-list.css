@@ -1,0 +1,51 @@
+/* DS adapter: resolve host values at this component boundary. */
+@layer theme {
+  .swb-contacts-list {
+    --swb-contacts-space-tiny: var(--ds-space-d4);
+    --swb-contacts-border: var(--ds-grey-medium);
+  }
+}
+
+@layer page {
+  .swb-contacts-list {
+    display: flex;
+    flex-direction: column;
+    min-height: 22rem;
+  }
+  .swb-person-avatar {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    width: 2.25rem;
+    aspect-ratio: 1;
+    background: var(--swb-contacts-border);
+  }
+  .swb-contacts-scroll {
+    flex: 1;
+    min-block-size: 0;
+    overflow: auto;
+  }
+  .swb-contacts-toolbar {
+    flex: none;
+    flex-wrap: nowrap;
+    margin-block: 8px 0;
+  }
+  @media (max-width: 720px) {
+    .swb-contacts-list {
+      min-height: 0;
+    }
+  }
+  .swb-contacts-people {
+    flex: 1;
+  }
+
+  .swb-icon-button {
+    display: grid;
+    place-items: center;
+    flex: 0 0 auto;
+    min-width: 2.5rem;
+    min-height: 2.75rem;
+    padding: var(--swb-contacts-space-tiny);
+    margin: 0;
+  }
+}

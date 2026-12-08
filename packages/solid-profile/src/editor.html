@@ -1,0 +1,172 @@
+<div style="display: contents">
+  <p
+    class="swb-empty"
+    data-simply-field="profile.empty"
+    data-simply-transform="escape_html"
+  >
+    No profile selected.
+  </p>
+  <article
+    class="swb-profile-card"
+    hidden
+    data-simply-field="profile.visibility"
+    data-simply-transform="attributes"
+    data-simply-attributes="hidden"
+  >
+    <section
+      class="swb-profile-details"
+      data-simply-field="profile.detailsVisibility"
+      data-simply-transform="attributes"
+      data-simply-attributes="hidden"
+    >
+      <h2
+        class="swb-profile-title"
+        data-simply-field="profile.title"
+        data-simply-transform="escape_html"
+      ></h2>
+      <details class="muze-solid-profile-source">
+        <summary>Profile source</summary>
+        <p
+          class="swb-resource-url"
+          data-simply-field="profile.id"
+          data-simply-transform="escape_html"
+        ></p>
+        <p
+          class="swb-muted"
+          data-simply-field="profile.sourceLabel"
+          data-simply-transform="escape_html"
+        ></p>
+      </details>
+      <dl class="swb-profile-fields" data-simply-list="profile.details">
+        <template
+          ><div class="swb-profile-field">
+            <dt
+              class="swb-profile-label"
+              data-simply-field="label"
+              data-simply-transform="escape_html"
+            ></dt>
+            <dd
+              class="swb-profile-value"
+              data-simply-field="value"
+              data-simply-transform="escape_html"
+            ></dd></div
+        ></template>
+      </dl>
+      <p
+        class="swb-empty"
+        data-simply-field="profile.noDetails"
+        data-simply-transform="escape_html"
+      ></p>
+      <button
+        class="muze-solid-design-tool muze-solid-profile-edit"
+        data-simply-command="editProfile"
+        hidden
+        data-simply-field="profile.editVisibility"
+        data-simply-transform="attributes"
+        data-simply-attributes="hidden"
+      >
+        <svg class="ds-icon ds-icon-feather" aria-hidden="true">
+          <use href="../assets/feather-icons.svg#edit"></use>
+        </svg>
+        Edit profile
+      </button>
+    </section>
+    <form
+      class="swb-profile-form"
+      hidden
+      data-simply-field="profile.formVisibility"
+      data-simply-transform="attributes"
+      data-simply-attributes="hidden"
+      data-simply-command="saveProfile"
+    >
+      <h2 class="swb-profile-title swb-profile-form-title">Edit profile</h2>
+      <div class="muze-solid-profile-body">
+        <p>
+          Leave unknown details empty. Use one value per line for multiple
+          emails, phone numbers or links.
+        </p>
+        <label class="muze-solid-design-label"
+          >Name<textarea
+            class="muze-solid-design-control swb-control swb-labeled-control swb-profile-line"
+            name="name"
+            data-simply-field="profile.name"
+            data-simply-command="profileChanged"
+            data-simply-immediate="true"
+            rows="1"
+          ></textarea></label
+        ><label class="muze-solid-design-label"
+          >Email addresses<textarea
+            class="muze-solid-design-control swb-control swb-labeled-control swb-profile-line"
+            name="email"
+            data-simply-field="profile.email"
+            data-simply-command="profileChanged"
+            data-simply-immediate="true"
+            rows="1"
+          ></textarea></label
+        ><label class="muze-solid-design-label"
+          >Phone numbers<textarea
+            class="muze-solid-design-control swb-control swb-labeled-control swb-profile-line"
+            name="phone"
+            data-simply-field="profile.phone"
+            data-simply-command="profileChanged"
+            data-simply-immediate="true"
+            rows="1"
+          ></textarea></label
+        ><label class="muze-solid-design-label"
+          >Websites<textarea
+            class="muze-solid-design-control swb-control swb-labeled-control swb-profile-line"
+            name="website"
+            data-simply-field="profile.website"
+            data-simply-command="profileChanged"
+            data-simply-immediate="true"
+            rows="1"
+          ></textarea></label
+        ><label class="muze-solid-design-label"
+          >WebID / public profile URL<textarea
+            class="muze-solid-design-control swb-control swb-labeled-control swb-profile-line"
+            name="webId"
+            data-simply-field="profile.webId"
+            data-simply-command="profileChanged"
+            data-simply-immediate="true"
+            rows="1"
+          ></textarea></label
+        ><label class="muze-solid-design-label"
+          >Notes<textarea
+            class="muze-solid-design-control swb-control swb-labeled-control swb-profile-notes"
+            name="notes"
+            data-simply-field="profile.notes"
+            data-simply-command="profileChanged"
+            data-simply-immediate="true"
+            rows="4"
+          ></textarea>
+        </label>
+        <p
+          role="status"
+          data-simply-field="profile.error"
+          data-simply-transform="escape_html"
+        ></p>
+      </div>
+      <div
+        class="muze-solid-design-toolbar muze-solid-design-dialog-footer swb-profile-actions swb-dialog-footer-standalone"
+      >
+        <button
+          class="muze-solid-design-button muze-solid-design-button-primary"
+          data-simply-field="profile.buttons"
+          data-simply-transform="attributes"
+          data-simply-attributes="disabled"
+        >
+          Save profile</button
+        ><button
+          type="button"
+          class="muze-solid-design-tool"
+          data-simply-command="cancelProfile"
+          data-simply-field="profile.buttons"
+          data-simply-transform="attributes"
+          data-simply-attributes="disabled"
+        >
+          Cancel
+        </button>
+      </div>
+    </form>
+  </article>
+</div>

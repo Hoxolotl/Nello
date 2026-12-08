@@ -1,0 +1,6 @@
+@layer page {
+  .swb-workspace-recovery {
+    position: relative;
+    z-index: 1;
+  }
+}

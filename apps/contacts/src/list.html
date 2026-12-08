@@ -1,0 +1,135 @@
+<div style="display: contents">
+  <section
+    class="swb-contacts-list ds-panels-pane ds-panels-list swb-list-pane"
+    aria-label="Contacts"
+  >
+    <div class="swb-contacts-scroll">
+      <ul class="swb-person-list swb-contacts-people" data-simply-list="people">
+        <template
+          ><li class="swb-list-item">
+            <button
+              class="swb-contact-select swb-list-action muze-solid-design-list-row muze-solid-design-list-state"
+              data-simply-field="selection"
+              data-simply-transform="attributes"
+              data-simply-attributes="aria-current"
+              data-simply-command="select"
+              data-simply-value=":value.id"
+            >
+              <span class="swb-person-avatar" aria-hidden="true"
+                ><svg class="ds-icon ds-icon-feather">
+                  <use
+                    href="../assets/feather-icons.svg#user"
+                  ></use></svg></span
+              ><span
+                data-simply-field="label"
+                data-simply-transform="escape_html"
+              ></span>
+            </button></li
+        ></template>
+      </ul>
+      <p
+        class="swb-empty"
+        data-simply-field="empty"
+        data-simply-transform="escape_html"
+      ></p>
+      <details class="swb-device-recovery">
+        <summary>Device data recovery</summary>
+        <p>
+          Import contacts saved by an earlier version on this device into this
+          address book. The previous copy is retained.
+        </p>
+        <button
+          class="muze-solid-design-button ds-button"
+          data-simply-command="swb_recoverContacts"
+        >
+          Import previous device contacts
+        </button>
+      </details>
+    </div>
+    <div
+      class="swb-contacts-toolbar muze-solid-design-toolbar"
+      role="group"
+      aria-label="Contact actions"
+    >
+      <label class="muze-solid-design-list-search"
+        ><span class="swb-visually-hidden">Search contacts</span
+        ><svg
+          class="ds-icon ds-icon-feather muze-solid-design-list-search-icon"
+          aria-hidden="true"
+        >
+          <use href="../assets/feather-icons.svg#search"></use></svg
+        ><input
+          class="muze-solid-design-control swb-control muze-solid-design-toolbar-input muze-solid-design-list-search-input"
+          type="search"
+          aria-label="Search contacts"
+          placeholder="Search"
+          data-simply-field="search"
+          data-simply-command="search"
+          data-simply-immediate="true"
+      /></label>
+      <button
+        class="muze-solid-design-tool"
+        type="button"
+        data-simply-command="newContact"
+        aria-label="Add contact"
+        title="Add contact"
+      >
+        <svg class="ds-icon ds-icon-feather" aria-hidden="true">
+          <use href="../assets/feather-icons.svg#plus"></use>
+        </svg>
+      </button>
+      <button
+        class="muze-solid-design-tool"
+        type="button"
+        data-simply-command="sync"
+        aria-label="Sync with Solid"
+        title="Sync with Solid"
+      >
+        <svg class="ds-icon ds-icon-feather" aria-hidden="true">
+          <use href="../assets/feather-icons.svg#refresh-cw"></use>
+        </svg>
+      </button>
+    </div>
+    <dialog
+      data-simply-behavior="muzeSolidDesignDialog"
+      class="ds-dialog new-contact-dialog muze-solid-design-dialog"
+    >
+      <form class="swb-dialog-form" data-simply-command="add">
+        <header class="muze-solid-design-dialog-header">
+          <h2 class="swb-dialog-title">New contact</h2>
+          <button
+            type="button"
+            class="ds-button muze-solid-design-marker-button muze-solid-design-dialog-close"
+            data-simply-command="cancelNew"
+            aria-label="Close new contact dialog"
+          >
+            <svg class="ds-icon ds-icon-feather" aria-hidden="true">
+              <use href="../assets/feather-icons.svg#x"></use>
+            </svg>
+          </button>
+        </header>
+        <div class="muze-solid-design-dialog-content">
+          <label class="muze-solid-design-label"
+            >Name<input
+              class="muze-solid-design-control swb-control swb-labeled-control"
+              name="name"
+              placeholder="Name (optional)"
+          /></label>
+        </div>
+        <footer class="muze-solid-design-dialog-footer">
+          <button
+            class="muze-solid-design-button ds-button ds-button-primary muze-solid-design-button-primary"
+          >
+            Add contact</button
+          ><button
+            class="muze-solid-design-button ds-button"
+            type="button"
+            data-simply-command="cancelNew"
+          >
+            Cancel
+          </button>
+        </footer>
+      </form>
+    </dialog>
+  </section>
+</div>
