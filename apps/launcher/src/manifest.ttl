@@ -1,3 +1,0 @@
-@prefix schema: <https://schema.org/> .
-<> a schema:SoftwareApplication ; schema:name "Solid Workbench" ;
-   schema:url <./> ; schema:image <icon.svg> .

@@ -1,5 +1,0 @@
-@prefix schema: <https://schema.org/> .
-<> a schema:SoftwareApplication ;
-    schema:name "Preferences" ;
-    schema:url <../preferences/> ;
-    schema:image <../assets/feather-icons.svg#settings> .
