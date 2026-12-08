@@ -1,0 +1,1860 @@
+[
+  {
+    "id": "8cd7169b-ec2b-4b1a-bc35-e2d2ac49e902",
+    "prefix": "PO Kerndoel 01",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Informatie verwerven",
+    "description": "Informatie verwerven",
+    "title": "De leerlingen leren informatie te verwerven uit gesproken taal. Ze leren tevens die informatie, mondeling of schriftelijk, gestructureerd weer te geven.",
+    "niveau": [
+      "po",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 01\n8cd7169b-ec2b-4b1a-bc35-e2d2ac49e902\nInformatie verwerven\nDe leerlingen leren informatie te verwerven uit gesproken taal. Ze leren tevens die informatie, mondeling of schriftelijk, gestructureerd weer te geven.\nInformatie verwerven\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Nederlands",
+    "domein": "Mondeling taalonderwijs",
+    "matchedKeywords": [
+      "weer"
+    ]
+  },
+  {
+    "id": "cf478309-4d3b-4e81-9077-764c0793496d",
+    "prefix": "PO Kerndoel 03",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Informatie beoordelen",
+    "description": "Informatie beoordelen",
+    "title": "De leerlingen leren informatie te beoordelen in discussies en in een gesprek dat informatief of opiniërend van karakter is en leren met argumenten te reageren.",
+    "niveau": [
+      "po",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 03\ncf478309-4d3b-4e81-9077-764c0793496d\nInformatie beoordelen\nDe leerlingen leren informatie te beoordelen in discussies en in een gesprek dat informatief of opiniërend van karakter is en leren met argumenten te reageren.\nInformatie beoordelen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Nederlands",
+    "domein": "Mondeling taalonderwijs",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "396bce44-46c7-4af6-880e-1fc3ace5128a",
+    "prefix": "PO Kerndoel 04",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Informatie opzoeken",
+    "description": "Informatie opzoeken",
+    "title": "De leerlingen leren informatie te achterhalen in informatieve en instructieve teksten, waaronder schema's, tabellen en digitale bronnen.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 04\n396bce44-46c7-4af6-880e-1fc3ace5128a\nInformatie opzoeken\nDe leerlingen leren informatie te achterhalen in informatieve en instructieve teksten, waaronder schema's, tabellen en digitale bronnen.\nInformatie opzoeken\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "tabel",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "fd1fd0be-25ed-47af-8ed1-15c8f6b2d8e8",
+    "prefix": "PO Kerndoel 05",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Teksttypen onderscheiden",
+    "description": "Teksttypen onderscheiden",
+    "title": "De leerlingen leren naar inhoud en vorm teksten te schrijven met verschillende functies, zoals: informeren, instrueren, overtuigen of plezier verschaffen.",
+    "niveau": [
+      "po",
+      "fase 2",
+      "fase 3",
+      "fase 1"
+    ],
+    "text": "PO Kerndoel 05\nfd1fd0be-25ed-47af-8ed1-15c8f6b2d8e8\nTeksttypen onderscheiden\nDe leerlingen leren naar inhoud en vorm teksten te schrijven met verschillende functies, zoals: informeren, instrueren, overtuigen of plezier verschaffen.\nTeksttypen onderscheiden\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "a81b68fb-b89b-4654-a27a-e46c2cf7dd98",
+    "prefix": "PO Kerndoel 07",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Informatie vergelijken",
+    "description": "Informatie vergelijken",
+    "title": "De leerlingen leren informatie en meningen te vergelijken en te beoordelen in verschillende teksten.",
+    "niveau": [
+      "po",
+      "fase 2",
+      "fase 3",
+      "fase 1"
+    ],
+    "text": "PO Kerndoel 07\na81b68fb-b89b-4654-a27a-e46c2cf7dd98\nInformatie vergelijken\nDe leerlingen leren informatie en meningen te vergelijken en te beoordelen in verschillende teksten.\nInformatie vergelijken\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "7c484813-ec13-451f-97b0-ff9b7fbab690",
+    "prefix": "PO Kerndoel 08",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Teksten produceren",
+    "description": "Teksten produceren",
+    "title": "De leerlingen leren informatie en meningen te ordenen bij het schrijven van een brief, een verslag, een formulier of een werkstuk. Zij besteden daarbij aandacht aan zinsbouw, correcte spelling, een leesbaar handschrift, bladspiegel, eventueel beeldende elementen en kleur.",
+    "niveau": [
+      "po",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 08\n7c484813-ec13-451f-97b0-ff9b7fbab690\nTeksten produceren\nDe leerlingen leren informatie en meningen te ordenen bij het schrijven van een brief, een verslag, een formulier of een werkstuk. Zij besteden daarbij aandacht aan zinsbouw, correcte spelling, een leesbaar handschrift, bladspiegel, eventueel beeldende elementen en kleur.\nTeksten produceren\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "7893825b-806a-4850-9870-8cb5f94cf5a6",
+    "prefix": "PO Kerndoel 09",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Plezier in lezen en schrijven",
+    "description": "Plezier in lezen en schrijven",
+    "title": "De leerlingen krijgen plezier in het lezen en schrijven van voor hen bestemde verhalen, gedichten en informatieve teksten.",
+    "niveau": [
+      "po",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 09\n7893825b-806a-4850-9870-8cb5f94cf5a6\nPlezier in lezen en schrijven\nDe leerlingen krijgen plezier in het lezen en schrijven van voor hen bestemde verhalen, gedichten en informatieve teksten.\nPlezier in lezen en schrijven\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "a776f9a3-32d3-48cb-bd83-5549c2c8ff49",
+    "prefix": "PO Kerndoel 10",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Strategieën hanteren",
+    "description": "Strategieen hanteren",
+    "title": "De leerlingen leren bij de doelen onder 'mondeling taalonderwijs' en 'schriftelijk taalonderwijs' strategieën te herkennen, te verwoorden, te gebruiken en te beoordelen.",
+    "niveau": [
+      "po",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 10\na776f9a3-32d3-48cb-bd83-5549c2c8ff49\nDe leerlingen leren bij de doelen onder 'mondeling taalonderwijs' en 'schriftelijk taalonderwijs' strategieën te herkennen, te verwoorden, te gebruiken en te beoordelen.\nStrategieen hanteren\nStrategieën hanteren\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Nederlands",
+    "domein": "Taalbeschouwing, waaronder strategieën",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "7b7a5317-c622-423c-b337-b4c656d8d372",
+    "prefix": "PO Kerndoel 11",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Principes en regels",
+    "description": "Principes en regels",
+    "title": "De leerlingen leren een aantal taalkundige principes en regels. Zij kunnen in een zin het onderwerp, het werkwoordelijk gezegde en delen van dat gezegde onderscheiden. De leerlingen kennen: regels voor het spellen van werkwoorden;",
+    "niveau": [
+      "po",
+      "fase 2",
+      "fase 3",
+      "fase 1"
+    ],
+    "text": "PO Kerndoel 11\n7b7a5317-c622-423c-b337-b4c656d8d372\nPrincipes en regels\nDe leerlingen leren een aantal taalkundige principes en regels. Zij kunnen in een zin het onderwerp, het werkwoordelijk gezegde en delen van dat gezegde onderscheiden. De leerlingen kennen: regels voor het spellen van werkwoorden;\nPrincipes en regels\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n",
+    "vak": "Nederlands",
+    "domein": "Taalbeschouwing, waaronder strategieën",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "f1c6d8e5-5f18-4ef8-8845-1923c71e5edc",
+    "prefix": "PO Kerndoel 21",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Teksten produceren",
+    "description": "Teksten produceren",
+    "title": "De leerlingen leren eenvoudige teksten in het Fries te schrijven over alledaagse onderwerpen met het doel met anderen over die onderwerpen te communiceren.",
+    "niveau": [
+      "po"
+    ],
+    "text": "PO Kerndoel 21\nf1c6d8e5-5f18-4ef8-8845-1923c71e5edc\nTeksten produceren\nDe leerlingen leren eenvoudige teksten in het Fries te schrijven over alledaagse onderwerpen met het doel met anderen over die onderwerpen te communiceren.\nTeksten produceren\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n",
+    "vak": "Fries",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "ca8a7c55-b038-4eb7-ab26-e87fa58bced0",
+    "prefix": "PO Kerndoel 23",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Wiskundetaal gebruiken",
+    "description": "Wiskundetaal gebruiken",
+    "title": "De leerlingen leren wiskundetaal gebruiken.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 23\nca8a7c55-b038-4eb7-ab26-e87fa58bced0\nWiskundetaal gebruiken\nDe leerlingen leren wiskundetaal gebruiken.\nWiskundetaal gebruiken\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Wiskundig inzicht en handelen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "7efa59c6-b263-42c3-9199-bf818c6a1b4b",
+    "prefix": "PO Kerndoel 24",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Wiskundige problemen oplossen",
+    "description": "Wiskundige problemen oplossen",
+    "title": "De leerlingen leren praktische en formele reken-wiskundige problemen op te lossen en redeneringen helder weer te geven.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 24\n7efa59c6-b263-42c3-9199-bf818c6a1b4b\nWiskundige problemen oplossen\nDe leerlingen leren praktische en formele reken-wiskundige problemen op te lossen en redeneringen helder weer te geven.\nWiskundige problemen oplossen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Wiskundig inzicht en handelen",
+    "matchedKeywords": [
+      "weer",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "b24b831e-ba83-4118-91d3-00ec1bc13650",
+    "prefix": "PO Kerndoel 25",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Strategieen beoordelen",
+    "description": "Strategieen beoordelen",
+    "title": "De leerlingen leren aanpakken bij het oplossen van reken wiskundeproblemen te onderbouwen en leren oplossingen te beoordelen.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 3",
+      "fase 2"
+    ],
+    "text": "PO Kerndoel 25\nb24b831e-ba83-4118-91d3-00ec1bc13650\nStrategieen beoordelen\nDe leerlingen leren aanpakken bij het oplossen van reken wiskundeproblemen te onderbouwen en leren oplossingen te beoordelen.\nStrategieen beoordelen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Wiskundig inzicht en handelen",
+    "matchedKeywords": [
+      "rekenen",
+      "delen"
+    ]
+  },
+  {
+    "id": "1ed1e736-c541-4b47-9061-34117d70c859",
+    "prefix": "PO Kerndoel 26",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Structuren doorzien",
+    "description": "Structuren doorzien",
+    "title": "De leerlingen leren structuur en samenhang van aantallen, gehele getallen, kommagetallen, breuken, procenten en verhoudingen op hoofdlijnen te doorzien en er in praktische situaties mee te rekenen.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 26\n1ed1e736-c541-4b47-9061-34117d70c859\nStructuren doorzien\nDe leerlingen leren structuur en samenhang van aantallen, gehele getallen, kommagetallen, breuken, procenten en verhoudingen op hoofdlijnen te doorzien en er in praktische situaties mee te rekenen.\nStructuren doorzien\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "c2bfba34-1ca1-4560-9131-67cd068f9713",
+    "prefix": "PO Kerndoel 27",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Basisbewerkingen automatiseren",
+    "description": "Basisbewerkingen automatiseren",
+    "title": "De leerlingen leren de basisbewerkingen met gehele getallen in elk geval tot 100 snel uit het hoofd uitvoeren, waarbij optellen en aftrekken tot 20 en de tafels van buiten gekend zijn.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 27\nc2bfba34-1ca1-4560-9131-67cd068f9713\nBasisbewerkingen automatiseren\nDe leerlingen leren de basisbewerkingen met gehele getallen in elk geval tot 100 snel uit het hoofd uitvoeren, waarbij optellen en aftrekken tot 20 en de tafels van buiten gekend zijn.\nBasisbewerkingen automatiseren\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "ff515534-6ed1-45cb-9767-ee4a70119b19",
+    "prefix": "PO Kerndoel 28",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schattend rekenen",
+    "description": "Schattend rekenen",
+    "title": "De leerlingen leren schattend tellen en rekenen.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 2",
+      "fase 3",
+      "fase 1"
+    ],
+    "text": "PO Kerndoel 28\nff515534-6ed1-45cb-9767-ee4a70119b19\nSchattend rekenen\nDe leerlingen leren schattend tellen en rekenen.\nSchattend rekenen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "1ef4dfbf-1810-4fc5-94ef-d455fdcf3661",
+    "prefix": "PO Kerndoel 29",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Handig rekenen",
+    "description": "Handig rekenen",
+    "title": "De leerlingen leren handig optellen, aftrekken, vermenigvuldigen en delen.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 29\n1ef4dfbf-1810-4fc5-94ef-d455fdcf3661\nHandig rekenen\nDe leerlingen leren handig optellen, aftrekken, vermenigvuldigen en delen.\nHandig rekenen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen",
+      "delen"
+    ]
+  },
+  {
+    "id": "93556d3a-c7d0-4a49-a692-6fddf17f9aa5",
+    "prefix": "PO Kerndoel 30",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Standaardprocedures",
+    "description": "Standaardprocedures",
+    "title": "De leerlingen leren schriftelijk optellen, aftrekken, vermenigvuldigen en delen volgens meer of minder verkorte standaardprocedures.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 3",
+      "fase 2"
+    ],
+    "text": "PO Kerndoel 30\n93556d3a-c7d0-4a49-a692-6fddf17f9aa5\nStandaardprocedures\nDe leerlingen leren schriftelijk optellen, aftrekken, vermenigvuldigen en delen volgens meer of minder verkorte standaardprocedures.\nStandaardprocedures\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen",
+      "delen"
+    ]
+  },
+  {
+    "id": "a40c6b0a-cb46-4fc3-b42d-23a4457ab21e",
+    "prefix": "PO Kerndoel 31",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Rekenmachine",
+    "description": "Rekenmachine",
+    "title": "De leerlingen leren de rekenmachine met inzicht te gebruiken.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 31\na40c6b0a-cb46-4fc3-b42d-23a4457ab21e\nRekenmachine\nDe leerlingen leren de rekenmachine met inzicht te gebruiken.\nRekenmachine\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "9ed074c3-29f2-475b-bbe3-aaca1b78077b",
+    "prefix": "PO Kerndoel 32",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meetkundige problemen oplossen",
+    "description": "Meetkundige problemen oplossen",
+    "title": "De leerlingen leren eenvoudige meetkundige problemen op te lossen.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 32\n9ed074c3-29f2-475b-bbe3-aaca1b78077b\nMeetkundige problemen oplossen\nDe leerlingen leren eenvoudige meetkundige problemen op te lossen.\nMeetkundige problemen oplossen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Meten en meetkunde",
+    "matchedKeywords": [
+      "meet",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "d4b16fc2-8c8a-46ae-956c-d5cdfc6ff03d",
+    "prefix": "PO Kerndoel 33",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Eenheden en maten",
+    "description": "Eenheden en maten",
+    "title": "De leerlingen leren meten en leren te rekenen met eenheden en maten, zoals bij tijd, geld, lengte, omtrek, oppervlakte, inhoud, gewicht, snelheid en temperatuur.",
+    "niveau": [
+      "po",
+      "1S",
+      "1F",
+      "fase 1",
+      "fase 2",
+      "fase 3"
+    ],
+    "text": "PO Kerndoel 33\nd4b16fc2-8c8a-46ae-956c-d5cdfc6ff03d\nEenheden en maten\nDe leerlingen leren meten en leren te rekenen met eenheden en maten, zoals bij tijd, geld, lengte, omtrek, oppervlakte, inhoud, gewicht, snelheid en temperatuur.\nEenheden en maten\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nReferentiekader taal en rekenen,  streefniveau 1\n86d05d5a-8dfa-422b-820c-50019985426d\n7002\n1S\n\nReferentiekader taal en rekenen,  fundamenteel niveau 1\nd5f99b58-31be-4ffc-89f4-9d7c65526879\n7001\n1F\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Meten en meetkunde",
+    "matchedKeywords": [
+      "meten",
+      "temperatuur",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "1095e038-a147-4b0a-bbfa-a202789744da",
+    "prefix": "PO Kerndoel 41",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Bouw van organismen",
+    "description": "Bouw van organismen",
+    "title": "De leerlingen leren over de bouw van planten, dieren en mensen en over de vorm en functie van hun onderdelen.",
+    "niveau": [
+      "po"
+    ],
+    "text": "PO Kerndoel 41\n1095e038-a147-4b0a-bbfa-a202789744da\nBouw van organismen\nDe leerlingen leren over de bouw van planten, dieren en mensen en over de vorm en functie van hun onderdelen.\nBouw van organismen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "c3d8c8c0-0f94-4dec-8ce6-f52fab27158f",
+    "prefix": "PO Kerndoel 42",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Natuurkundige verschijnselen",
+    "description": "Natuurkundige verschijnselen",
+    "title": "De leerlingen leren onderzoek doen aan materialen en natuurkundige verschijnselen, zoals licht, geluid, electriciteit, kracht, magnetisme en temperatuur.",
+    "niveau": [
+      "po",
+      "ob vmbo",
+      "fase 3",
+      "fase 1",
+      "fase 2"
+    ],
+    "text": "PO Kerndoel 42\nc3d8c8c0-0f94-4dec-8ce6-f52fab27158f\nNatuurkundige verschijnselen\nDe leerlingen leren onderzoek doen aan materialen en natuurkundige verschijnselen, zoals licht, geluid, electriciteit, kracht, magnetisme en temperatuur.\nNatuurkundige verschijnselen\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nonderbouw vmbo: leerjaar 1, leerjaar 2\nc2ad90a9-30fb-49f2-89c2-bd269b60a784\nob vmbo\n3100\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "temperatuur",
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "89dafb2b-df9c-4f05-af37-1468f91983d1",
+    "prefix": "PO Kerndoel 48",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgang met water",
+    "description": "Omgang met water",
+    "title": "Kinderen leren over de maatregelen die in Nederland genomen worden/ werden om bewoning van door water bedreigde gebieden mogelijk te maken.",
+    "niveau": [
+      "po",
+      "fase 2",
+      "fase 3",
+      "fase 1"
+    ],
+    "text": "PO Kerndoel 48\n89dafb2b-df9c-4f05-af37-1468f91983d1\nOmgang met water\nKinderen leren over de maatregelen die in Nederland genomen worden/ werden om bewoning van door water bedreigde gebieden mogelijk te maken.\nOmgang met water\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n\nfase 2: middenbouw primair onderwijs: groep 4, groep 5, groep 6\n5edad2fa-2cf0-4701-93d9-97edbe06ac02\nfase 2\n1202\n\nfase 3: bovenbouw primair onderwijs: groep 7, groep 8\nfc0fa444-07f6-4744-b7a7-6f9aadeeff42\nfase 3\n1204\n\nfase 1: onderbouw primair onderwijs groep 1, groep 2, groep 3\n0a3d23df-1758-439b-b219-cd2854cc639b\nfase 1\n1200\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Ruimte",
+    "matchedKeywords": [
+      "water"
+    ]
+  },
+  {
+    "id": "c5ee2260-0c89-4d45-812d-ec049770e108",
+    "prefix": "SO nl/ml Kerndoel LO 1",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Zintuigen en motoriek",
+    "description": "Zintuigen en motoriek",
+    "title": "De leerlingen leren hun zintuiglijke en motorische mogelijkheden optimaliseren en geïntegreerd gebruiken en leren omgaan met hun beperkingen, hulpmiddelen en met de hulp van anderen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LO 1\nc5ee2260-0c89-4d45-812d-ec049770e108\nZintuigen en motoriek\nDe leerlingen leren hun zintuiglijke en motorische mogelijkheden optimaliseren en geïntegreerd gebruiken en leren omgaan met hun beperkingen, hulpmiddelen en met de hulp van anderen.\nZintuigen en motoriek\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Zintuigelijke en motorische ontwikkeling",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "3a68c840-0451-4538-87e3-83bdf331dc15",
+    "prefix": "SO nl/ml Kerndoel LO 4",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Leren leren",
+    "description": "Leren leren",
+    "title": "De leerlingen leren belangstelling hebben voor de wereld om hen heen, ze leren deze gemotiveerd onderzoeken en daarin taken uitvoeren, waarbij ze gebruik maken van informatie, strategieën en vaardigheden en ze leren reflecteren op eigen handelen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LO 4\n3a68c840-0451-4538-87e3-83bdf331dc15\nLeren leren\nDe leerlingen leren belangstelling hebben voor de wereld om hen heen, ze leren deze gemotiveerd onderzoeken en daarin taken uitvoeren, waarbij ze gebruik maken van informatie, strategieën en vaardigheden en ze leren reflecteren op eigen handelen.\nLeren leren\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Leren leren",
+    "matchedKeywords": [
+      "onderzoek",
+      "delen"
+    ]
+  },
+  {
+    "id": "e46ad1ef-e5ed-45e2-8e00-307ff2b2a0b6",
+    "prefix": "SO nl/ml Kerndoel LO 5",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgaan met media en technologische hulpmiddelen",
+    "description": "Omgaan met media en technologische hulpmiddelen",
+    "title": "De leerlingen leren omgaan met media en technologische hulp- middelen, waaronder hulpmiddelen en aanpassingen voor de beperking, die de redzaamheid vergroten.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LO 5\ne46ad1ef-e5ed-45e2-8e00-307ff2b2a0b6\nOmgaan met media en technologische hulpmiddelen\nDe leerlingen leren omgaan met media en technologische hulp- middelen, waaronder hulpmiddelen en aanpassingen voor de beperking, die de redzaamheid vergroten.\nOmgaan met media en technologische hulpmiddelen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Omgaan met media en technologische hulpmiddelen",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "156c4c87-5a09-404b-b84e-2e16773d8da2",
+    "prefix": "SO nl/ml Kerndoel LS 8",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Luisteren",
+    "description": "Luisteren",
+    "title": "De leerlingen leren informatie te verwerven uit gesproken taal. Ze leren tevens die informatie, mondeling of schriftelijk, gestructureerd weer te geven",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 8\n156c4c87-5a09-404b-b84e-2e16773d8da2\nLuisteren\nDe leerlingen leren informatie te verwerven uit gesproken taal. Ze leren tevens die informatie, mondeling of schriftelijk, gestructureerd weer te geven\nLuisteren\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Mondeling taalonderwijs",
+    "matchedKeywords": [
+      "weer"
+    ]
+  },
+  {
+    "id": "0fad4bea-d9ee-40d2-96aa-42b2a5f46d0c",
+    "prefix": "SO nl/ml Kerndoel LS 10",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Gesprekken voeren",
+    "description": "Gesprekken voeren",
+    "title": "De leerlingen leren informatie te beoordelen in discussies en in een gesprek dat informatief of opiniërend van karakter is en leren met argumenten te reageren.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 10\n0fad4bea-d9ee-40d2-96aa-42b2a5f46d0c\nGesprekken voeren\nDe leerlingen leren informatie te beoordelen in discussies en in een gesprek dat informatief of opiniërend van karakter is en leren met argumenten te reageren.\nGesprekken voeren\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Mondeling taalonderwijs",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "acbe1e48-6818-4535-9355-d0433f6a46b5",
+    "prefix": "SO nl/ml Kerndoel LS 11",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Lezen",
+    "description": "Lezen",
+    "title": "De leerlingen leren informatie te achterhalen in informatieve en instructieve teksten, waaronder schema's, tabellen en digitale bronnen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 11\nacbe1e48-6818-4535-9355-d0433f6a46b5\nLezen\nDe leerlingen leren informatie te achterhalen in informatieve en instructieve teksten, waaronder schema's, tabellen en digitale bronnen.\nLezen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "tabel"
+    ]
+  },
+  {
+    "id": "53c424ca-7fb5-4014-aa55-0ddf11768b73",
+    "prefix": "SO nl/ml Kerndoel LS 12",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schrijven",
+    "description": "Schrijven",
+    "title": "De leerlingen leren naar inhoud en vorm teksten te schrijven met verschillende functies, zoals: informeren, instrueren, overtuigen of plezier verschaffen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 12\n53c424ca-7fb5-4014-aa55-0ddf11768b73\nSchrijven\nDe leerlingen leren naar inhoud en vorm teksten te schrijven met verschillende functies, zoals: informeren, instrueren, overtuigen of plezier verschaffen.\nSchrijven\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "576894bf-95a3-4759-bda4-2b006de2af88",
+    "prefix": "SO nl/ml Kerndoel LS 14",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Informatie vergelijken",
+    "description": "Informatie vergelijken",
+    "title": "De leerlingen leren informatie en meningen te vergelijken en te beoordelen in verschillende teksten.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 14\n576894bf-95a3-4759-bda4-2b006de2af88\nInformatie vergelijken\nDe leerlingen leren informatie en meningen te vergelijken en te beoordelen in verschillende teksten.\nInformatie vergelijken\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "fe5dfcb6-14e7-4772-ac1f-777b9bc1df4f",
+    "prefix": "SO nl/ml Kerndoel LS 15",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Informatie ordenen",
+    "description": "Informatie ordenen",
+    "title": "De leerlingen leren informatie en meningen te ordenen bij het schrijven van een brief, een verslag, een formulier of een werkstuk. Zij besteden daarbij aandacht aan zinsbouw, correcte spelling, een leesbaar hand- schrift, bladspiegel, eventueel beeldende elementen en kleur.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 15\nfe5dfcb6-14e7-4772-ac1f-777b9bc1df4f\nInformatie ordenen\nDe leerlingen leren informatie en meningen te ordenen bij het schrijven van een brief, een verslag, een formulier of een werkstuk. Zij besteden daarbij aandacht aan zinsbouw, correcte spelling, een leesbaar hand- schrift, bladspiegel, eventueel beeldende elementen en kleur.\nInformatie ordenen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "c21d6e0f-5553-4a16-b745-b64993b5b845",
+    "prefix": "SO nl/ml Kerndoel LS 16",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Positieve attitude",
+    "description": "Positieve attitude",
+    "title": "De leerlingen krijgen plezier in het lezen en schrijven van voor hen bestemde verhalen, gedichten en informatieve teksten.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 16\nc21d6e0f-5553-4a16-b745-b64993b5b845\nPositieve attitude\nDe leerlingen krijgen plezier in het lezen en schrijven van voor hen bestemde verhalen, gedichten en informatieve teksten.\nPositieve attitude\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "043fbba8-9324-491e-9822-7a6d63214a5f",
+    "prefix": "SO nl/ml Kerndoel LS 17",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Strategieen",
+    "description": "Strategieen",
+    "title": "De leerlingen leren bij de doelen onder ‘mondeling taalonderwijs’ en ‘schriftelijk taalonderwijs’ strategieën te herkennen, te verwoorden, te gebruiken en te beoordelen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 17\n043fbba8-9324-491e-9822-7a6d63214a5f\nStrategieen\nDe leerlingen leren bij de doelen onder ‘mondeling taalonderwijs’ en ‘schriftelijk taalonderwijs’ strategieën te herkennen, te verwoorden, te gebruiken en te beoordelen.\nStrategieen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Taalbeschouwing, waaronder strategieën",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "f40d3dd3-0c93-4e76-bb6f-478a16639b89",
+    "prefix": "SO nl/ml Kerndoel LS 18",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Taalkundige principes",
+    "description": "Taalkundige principes",
+    "title": "De leerlingen leren een aantal taalkundige principes en regels. Zij kunnen in een zin het onderwerp, het werkwoordelijk gezegde en delen van dat gezegde onderscheiden.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 18\nf40d3dd3-0c93-4e76-bb6f-478a16639b89\nTaalkundige principes\nDe leerlingen leren een aantal taalkundige principes en regels. Zij kunnen in een zin het onderwerp, het werkwoordelijk gezegde en delen van dat gezegde onderscheiden.\nTaalkundige principes\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlands",
+    "domein": "Taalbeschouwing, waaronder strategieën",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "d167f9b1-cd8b-47d5-a218-6c6bc661fa11",
+    "prefix": "SO nl/ml Kerndoel LS 22",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Doelgericht uiten",
+    "description": "Doelgericht uiten",
+    "title": "De leerlingen leren dat men kan gebaren en kijken met verschillende doelen (tekstsoorten) en leren verhalen en gebeurtenissen weer te geven in de NGT.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 22\nd167f9b1-cd8b-47d5-a218-6c6bc661fa11\nDoelgericht uiten\nDe leerlingen leren dat men kan gebaren en kijken met verschillende doelen (tekstsoorten) en leren verhalen en gebeurtenissen weer te geven in de NGT.\nDoelgericht uiten\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlandse gebarentaal",
+    "domein": "Tekstuele vaardigheden",
+    "matchedKeywords": [
+      "weer"
+    ]
+  },
+  {
+    "id": "e79198ce-df12-45c2-bf40-db070246ad0a",
+    "prefix": "SO nl/ml Kerndoel LS 24",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Strategieen herkennen",
+    "description": "Strategieen herkennen",
+    "title": "De leerlingen leren bij gebruik van de NGT strategieën herkennen, ‘verwoorden’, gebruiken en beoordelen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 24\ne79198ce-df12-45c2-bf40-db070246ad0a\nStrategieen herkennen\nDe leerlingen leren bij gebruik van de NGT strategieën herkennen, ‘verwoorden’, gebruiken en beoordelen.\nStrategieen herkennen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Nederlandse gebarentaal",
+    "domein": "Taalbeschouwing, waaronder strategieën",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "7d4c4b30-f87e-4dec-bb45-1b3c1ed848d0",
+    "prefix": "SO nl/ml Kerndoel LS 30",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schrijven",
+    "description": "Schrijven",
+    "title": "De leerlingen leren de schrijfwijze van enkele eenvoudige woorden over alledaagse onderwerpen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 30\n7d4c4b30-f87e-4dec-bb45-1b3c1ed848d0\nSchrijven\nDe leerlingen leren de schrijfwijze van enkele eenvoudige woorden over alledaagse onderwerpen.\nSchrijven\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "104dcc4b-bf62-4842-a1f1-becb0db0d76a",
+    "prefix": "SO nl/ml Kerndoel LS 36",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schrijven",
+    "description": "Schrijven",
+    "title": "De leerlingen leren eenvoudige teksten in het Fries te schrijven over alledaagse onderwerpen met het doel met anderen over die onderwer- pen te communiceren.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 36\n104dcc4b-bf62-4842-a1f1-becb0db0d76a\nSchrijven\nDe leerlingen leren eenvoudige teksten in het Fries te schrijven over alledaagse onderwerpen met het doel met anderen over die onderwer- pen te communiceren.\nSchrijven\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Fries",
+    "domein": "Schriftelijk taalonderwijs",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "105224c7-d64e-4de8-b384-f33dd9a16d5f",
+    "prefix": "SO nl/ml Kerndoel LS 39",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Wiskundig redeneren",
+    "description": "Wiskundig redeneren",
+    "title": "De leerlingen leren praktische en formele reken-wiskundige problemen op te lossen en redeneringen helder weer te geven.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 39\n105224c7-d64e-4de8-b384-f33dd9a16d5f\nWiskundig redeneren\nDe leerlingen leren praktische en formele reken-wiskundige problemen op te lossen en redeneringen helder weer te geven.\nWiskundig redeneren\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Wiskundig inzicht en handelen",
+    "matchedKeywords": [
+      "weer"
+    ]
+  },
+  {
+    "id": "96a77b48-bf73-47b9-889e-84c9d89d6c09",
+    "prefix": "SO nl/ml Kerndoel LS 40",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Probleemaanpak",
+    "description": "Probleemaanpak",
+    "title": "De leerlingen leren aanpakken bij het oplossen van reken-wiskunde- problemen te onderbouwen en leren oplossingen te beoordelen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 40\n96a77b48-bf73-47b9-889e-84c9d89d6c09\nProbleemaanpak\nDe leerlingen leren aanpakken bij het oplossen van reken-wiskunde- problemen te onderbouwen en leren oplossingen te beoordelen.\nProbleemaanpak\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Wiskundig inzicht en handelen",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "c2374829-7eda-46d3-9a0b-68c216865fa2",
+    "prefix": "SO nl/ml Kerndoel LS 41",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Structuur en samenhang",
+    "description": "Structuur en samenhang",
+    "title": "De leerlingen leren structuur en samenhang van aantallen, gehele getallen, kommagetallen, breuken, procenten en verhoudingen op hoofdlijnen te doorzien en er in praktische situaties mee te rekenen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 41\nc2374829-7eda-46d3-9a0b-68c216865fa2\nStructuur en samenhang\nDe leerlingen leren structuur en samenhang van aantallen, gehele getallen, kommagetallen, breuken, procenten en verhoudingen op hoofdlijnen te doorzien en er in praktische situaties mee te rekenen.\nStructuur en samenhang\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "4c6aad7e-ccc2-4077-859c-f1fb5ff708c1",
+    "prefix": "SO nl/ml Kerndoel LS 43",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schatten",
+    "description": "Schatten",
+    "title": "De leerlingen leren schattend tellen en rekenen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 43\n4c6aad7e-ccc2-4077-859c-f1fb5ff708c1\nSchatten\nDe leerlingen leren schattend tellen en rekenen.\nSchatten\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "33dd8795-2494-4745-b38b-bdf2914b738f",
+    "prefix": "SO nl/ml Kerndoel LS 44",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Rekenen met getallen",
+    "description": "Rekenen met getallen",
+    "title": "De leerlingen leren handig optellen, aftrekken, vermenigvuldigen en delen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 44\n33dd8795-2494-4745-b38b-bdf2914b738f\nRekenen met getallen\nDe leerlingen leren handig optellen, aftrekken, vermenigvuldigen en delen.\nRekenen met getallen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen",
+      "delen"
+    ]
+  },
+  {
+    "id": "2989d830-2c5f-4c81-8125-896c918b4c59",
+    "prefix": "SO nl/ml Kerndoel LS 45",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schriftelijk rekenen",
+    "description": "Schriftelijk rekenen",
+    "title": "De leerlingen leren schriftelijk optellen, aftrekken, vermenigvuldigen en delen volgens meer of minder verkorte standaardprocedures.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 45\n2989d830-2c5f-4c81-8125-896c918b4c59\nSchriftelijk rekenen\nDe leerlingen leren schriftelijk optellen, aftrekken, vermenigvuldigen en delen volgens meer of minder verkorte standaardprocedures.\nSchriftelijk rekenen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Getallen en bewerkingen",
+    "matchedKeywords": [
+      "rekenen",
+      "delen"
+    ]
+  },
+  {
+    "id": "ef2b26b0-9fff-4c70-b640-946d41684814",
+    "prefix": "SO nl/ml Kerndoel LS 57",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Opbouw van leven",
+    "description": "Opbouw van leven",
+    "title": "De leerlingen leren over de bouw van planten, dieren en mensen en over de vorm en functie van hun onderdelen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 57\nef2b26b0-9fff-4c70-b640-946d41684814\nOpbouw van leven\nDe leerlingen leren over de bouw van planten, dieren en mensen en over de vorm en functie van hun onderdelen.\nOpbouw van leven\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "adc02a35-0900-4fcd-be91-8d7b1eaf4342",
+    "prefix": "SO nl/ml Kerndoel LS 58",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Onderzoek doen",
+    "description": "Onderzoek doen",
+    "title": "De leerlingen leren onderzoek doen aan materialen en natuurkundige verschijnselen, zoals licht, geluid, elektriciteit, kracht, magnetisme en temperatuur.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 58\nadc02a35-0900-4fcd-be91-8d7b1eaf4342\nOnderzoek doen\nDe leerlingen leren onderzoek doen aan materialen en natuurkundige verschijnselen, zoals licht, geluid, elektriciteit, kracht, magnetisme en temperatuur.\nOnderzoek doen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "temperatuur",
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "afe38292-93af-4091-804f-44d962e76199",
+    "prefix": "SO nl/ml Kerndoel LS 59",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Weer en Klimaat",
+    "description": "Weer en Klimaat",
+    "title": "De leerlingen leren hoe je weer en klimaat kunt beschrijven met behulp van temperatuur, neerslag en wind.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 59\nafe38292-93af-4091-804f-44d962e76199\nWeer en Klimaat\nDe leerlingen leren hoe je weer en klimaat kunt beschrijven met behulp van temperatuur, neerslag en wind.\nWeer en Klimaat\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "temperatuur",
+      "weer",
+      "klimaat",
+      "schrijven"
+    ]
+  },
+  {
+    "id": "4ef246fa-c081-4a78-852a-5a61c23d12dc",
+    "prefix": "SO nl/ml Kerndoel LS 64",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Water in Nederland",
+    "description": "Water in Nederland",
+    "title": "Leerlingen leren over de maatregelen die in Nederland genomen worden/werden om bewoning van door water bedreigde gebieden mogelijk te maken.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 64\n4ef246fa-c081-4a78-852a-5a61c23d12dc\nWater in Nederland\nLeerlingen leren over de maatregelen die in Nederland genomen worden/werden om bewoning van door water bedreigde gebieden mogelijk te maken.\nWater in Nederland\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Ruimte",
+    "matchedKeywords": [
+      "water"
+    ]
+  },
+  {
+    "id": "0d98aa7e-ac35-4999-abcd-bbaf6c3883ae",
+    "prefix": "SO nl/ml Kerndoel LS 72",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Vormgeven",
+    "description": "Materialen onderzoeken",
+    "title": "De leerlingen leren de mogelijkheden van materialen onderzoeken en toepassen in hun eigen werk. Daarbij gebruiken ze de benodigde gereedschappen op een veilige manier.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 72\n0d98aa7e-ac35-4999-abcd-bbaf6c3883ae\nVormgeven\nDe leerlingen leren de mogelijkheden van materialen onderzoeken en toepassen in hun eigen werk. Daarbij gebruiken ze de benodigde gereedschappen op een veilige manier.\nMaterialen onderzoeken\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Kunstzinnige oriëntatie",
+    "domein": "Tekenen en handvaardigheid",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "a3c12add-d27b-4ad4-8d10-dd8820433385",
+    "prefix": "SO nl/ml Kerndoel LS 74",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Beschouwen",
+    "description": "Beeldende producten",
+    "title": "De leerlingen leren dat mensen door middel van beeldende producten (reclame, media, kleding, kunst) iets kunnen meedelen en overbrengen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 74\na3c12add-d27b-4ad4-8d10-dd8820433385\nBeschouwen\nDe leerlingen leren dat mensen door middel van beeldende producten (reclame, media, kleding, kunst) iets kunnen meedelen en overbrengen.\nBeeldende producten\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Kunstzinnige oriëntatie",
+    "domein": "Tekenen en handvaardigheid",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "a1e48228-b3fa-4232-9639-68abcb3e1dcf",
+    "prefix": "SO nl/ml Kerndoel LS 81",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Uitvoeren",
+    "description": "Uitvoeren",
+    "title": "De leerlingen leren speelliederen en dansen uitvoeren en ervaringen, gevoelens, situaties en gebeurtenissen met elkaar in beweging en dans weergeven.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 81\na1e48228-b3fa-4232-9639-68abcb3e1dcf\nUitvoeren\nDe leerlingen leren speelliederen en dansen uitvoeren en ervaringen, gevoelens, situaties en gebeurtenissen met elkaar in beweging en dans weergeven.\nUitvoeren\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Kunstzinnige oriëntatie",
+    "domein": "Spel en beweging",
+    "matchedKeywords": [
+      "weer"
+    ]
+  },
+  {
+    "id": "7b4af106-9516-46e9-8570-b7eb596118b9",
+    "prefix": "SO nl/ml Kerndoel LS 82",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Beoordelen",
+    "description": "Beoordelen",
+    "title": "De leerlingen leren verschillen en overeenkomsten aangeven tussen het eigen spel en dat van anderen. Ze leggen daarbij relaties tussen spel en de dagelijkse werkelijkheid.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 82\n7b4af106-9516-46e9-8570-b7eb596118b9\nBeoordelen\nDe leerlingen leren verschillen en overeenkomsten aangeven tussen het eigen spel en dat van anderen. Ze leggen daarbij relaties tussen spel en de dagelijkse werkelijkheid.\nBeoordelen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Kunstzinnige oriëntatie",
+    "domein": "Spel en beweging",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "ae744880-7c0a-43ad-ab1f-aa03b85f69df",
+    "prefix": "SO nl/ml Kerndoel LS 86",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Zwemmen",
+    "description": "Zwemmen",
+    "title": "De leerlingen leren deelnemen aan verschillende zwemactiviteiten: drijven, watertrappelen, in en onder water verplaatsen, in het water springen en duiken.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 86\nae744880-7c0a-43ad-ab1f-aa03b85f69df\nZwemmen\nDe leerlingen leren deelnemen aan verschillende zwemactiviteiten: drijven, watertrappelen, in en onder water verplaatsen, in het water springen en duiken.\nZwemmen\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "matchedKeywords": [
+      "water"
+    ]
+  },
+  {
+    "id": "d7d13c96-a1a1-493c-8338-5e2cfc6908d4",
+    "prefix": "SO zml/mg Kerndoel LO 5",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Werkhouding",
+    "description": "Werkhouding",
+    "title": "De leerlingen leren belangstelling hebben voor de omringende wereld en leren die wereld onderzoeken en daarin taken uitvoeren.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LO 5\nd7d13c96-a1a1-493c-8338-5e2cfc6908d4\nWerkhouding\nDe leerlingen leren belangstelling hebben voor de omringende wereld en leren die wereld onderzoeken en daarin taken uitvoeren.\nWerkhouding\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Leren leren",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "478aa221-2cba-42e3-8139-f1e95247bcf0",
+    "prefix": "SO zml/mg Kerndoel LO 7",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgaan met media en technologische hulpmiddelen",
+    "description": "Omgaan met media en technologische hulpmiddelen",
+    "title": "De leerlingen leren gebruik maken van communicatiemedia en technologische hulpmiddelen.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LO 7\n478aa221-2cba-42e3-8139-f1e95247bcf0\nOmgaan met media en technologische hulpmiddelen\nDe leerlingen leren gebruik maken van communicatiemedia en technologische hulpmiddelen.\nOmgaan met media en technologische hulpmiddelen\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Omgaan met media en technologische hulpmiddelen",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "41f817e1-e743-4e04-819f-76429801c1e9",
+    "prefix": "SO zml/mg Kerndoel LS 10",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Communicatie",
+    "description": "Communicatie",
+    "title": "De leerlingen leren communiceren met woorden, gebaren, picto’s of andere voor hen geëigende middelen.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 10\n41f817e1-e743-4e04-819f-76429801c1e9\nCommunicatie\nDe leerlingen leren communiceren met woorden, gebaren, picto’s of andere voor hen geëigende middelen.\nCommunicatie\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "a9df5770-860a-41a5-8e83-11941c0849c6",
+    "prefix": "SO zml/mg Kerndoel LS 19",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meten",
+    "description": "Meten",
+    "title": "De leerlingen leren meten en wegen en leren omgaan met meet­ instrumenten, gangbare maten en eenheden.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 19\na9df5770-860a-41a5-8e83-11941c0849c6\nMeten\nDe leerlingen leren meten en wegen en leren omgaan met meet­ instrumenten, gangbare maten en eenheden.\nMeten\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "matchedKeywords": [
+      "meten",
+      "meet"
+    ]
+  },
+  {
+    "id": "c7b77268-f2ff-439d-9693-0b0cfbd34f7e",
+    "prefix": "SO zml/mg Kerndoel LS 20",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Geld",
+    "description": "Geld",
+    "title": "De leerlingen leren omgaan met geld en betaalmiddelen.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 20\nc7b77268-f2ff-439d-9693-0b0cfbd34f7e\nGeld\nDe leerlingen leren omgaan met geld en betaalmiddelen.\nGeld\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "4a61d950-6090-431c-bc2d-1cd0b6d57811",
+    "prefix": "SO zml/mg Kerndoel LS 23",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Seksuele diversiteit",
+    "description": "Seksuele diversiteit",
+    "title": "De leerlingen leren de seksuele verschillen respecteren tussen jongens en meisjes en leren op een weerbare en open wijze omgaan met de eigen lichamelijkheid en die van anderen.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 23\n4a61d950-6090-431c-bc2d-1cd0b6d57811\nSeksuele diversiteit\nDe leerlingen leren de seksuele verschillen respecteren tussen jongens en meisjes en leren op een weerbare en open wijze omgaan met de eigen lichamelijkheid en die van anderen.\nSeksuele diversiteit\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Mens en samenleving",
+    "matchedKeywords": [
+      "weer"
+    ]
+  },
+  {
+    "id": "231a41d0-54ee-4513-a264-991d4e943133",
+    "prefix": "SO zml/mg Kerndoel LS 35",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Biologie",
+    "description": "Biologie",
+    "title": "De leerlingen leren kenmerken aangeven van bossen, weiden, bouw­ land, parken en water.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 35\n231a41d0-54ee-4513-a264-991d4e943133\nBiologie\nDe leerlingen leren kenmerken aangeven van bossen, weiden, bouw­ land, parken en water.\nBiologie\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "water"
+    ]
+  },
+  {
+    "id": "7d5c1454-ab48-4ef8-ba1c-32a42f4dd4e2",
+    "prefix": "SO zml/mg Kerndoel LS 37",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Weer",
+    "description": "Weer",
+    "title": "De leerlingen leren weer­-meetinstrumenten aflezen, elementen benoemen die van belang zijn bij het weer en leren aangeven wat de invloed van weertypen op de mens is.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 37\n7d5c1454-ab48-4ef8-ba1c-32a42f4dd4e2\nWeer\nDe leerlingen leren weer­-meetinstrumenten aflezen, elementen benoemen die van belang zijn bij het weer en leren aangeven wat de invloed van weertypen op de mens is.\nWeer\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "meet",
+      "weer"
+    ]
+  },
+  {
+    "id": "b6495430-ecfd-476d-8961-81db16798698",
+    "prefix": "SO zml/mg Kerndoel LS 51",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Beeldende vorming",
+    "description": "Beeldende vorming",
+    "title": "De leerlingen leren beeldende mogelijkheden van materialen onderzoeken en toepassen in hun eigen werk en leren daarbij de benodigde gereedschappen op een veilige manier gebruiken.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 51\nb6495430-ecfd-476d-8961-81db16798698\nBeeldende vorming\nDe leerlingen leren beeldende mogelijkheden van materialen onderzoeken en toepassen in hun eigen werk en leren daarbij de benodigde gereedschappen op een veilige manier gebruiken.\nBeeldende vorming\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Kunstzinnige oriëntatie",
+    "domein": "Tekenen en handvaardigheid",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "268a4873-911b-452c-9c03-dea8674c2593",
+    "prefix": "SO zml/mg Kerndoel LS 52",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Beeld en communicatie",
+    "description": "Beeld en communicatie",
+    "title": "De leerlingen leren ontdekken en ervaren dat mensen iets willen meedelen en overbrengen door gebruik te maken van beeldende producten.",
+    "niveau": [
+      "so zml/mb"
+    ],
+    "text": "SO zml/mg Kerndoel LS 52\n268a4873-911b-452c-9c03-dea8674c2593\nBeeld en communicatie\nDe leerlingen leren ontdekken en ervaren dat mensen iets willen meedelen en overbrengen door gebruik te maken van beeldende producten.\nBeeld en communicatie\nspeciaal onderwijs zeer moeilijk lerend/meervoudig beperkt\nedea6b04-1b3f-45f6-a7c9-4e64e59eb503\nso zml/mb\n0001\n",
+    "vak": "Kunstzinnige oriëntatie",
+    "domein": "Tekenen en handvaardigheid",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "f7275bef-08c2-44b8-9c22-dde0072a155e",
+    "prefix": "VSO Kerndoel AM 16",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schrijven",
+    "description": "Schrijven",
+    "title": "De leerling leert zich schriftelijk begrijpelijk uit te drukken in korte, eenvoudige teksten over alledaagse en werkgerelateerde onderwerpen.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 16\nf7275bef-08c2-44b8-9c22-dde0072a155e\nSchrijven\nDe leerling leert zich schriftelijk begrijpelijk uit te drukken in korte, eenvoudige teksten over alledaagse en werkgerelateerde onderwerpen.\nSchrijven\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "b20390ef-16c9-4f97-9563-83dc4c8c775d",
+    "prefix": "VSO Kerndoel AM 19",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Planmatig werken met taal",
+    "description": "Planmatig werken met taal",
+    "title": "De leerling leert om taalactiviteiten (spreken, luisteren, schrijven en lezen) voor te bereiden, te plannen en na te kijken.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 19\nb20390ef-16c9-4f97-9563-83dc4c8c775d\nPlanmatig werken met taal\nDe leerling leert om taalactiviteiten (spreken, luisteren, schrijven en lezen) voor te bereiden, te plannen en na te kijken.\nPlanmatig werken met taal\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "65256452-b22c-4804-a0c9-f42e2398c418",
+    "prefix": "VSO Kerndoel AM 25",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schrijven",
+    "description": "Schrijven",
+    "title": "De leerling leert een korte eenvoudige schriftelijke mededeling te doen en leert formulieren in te vullen met persoonlijke details.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 25\n65256452-b22c-4804-a0c9-f42e2398c418\nSchrijven\nDe leerling leert een korte eenvoudige schriftelijke mededeling te doen en leert formulieren in te vullen met persoonlijke details.\nSchrijven\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "100e80ce-cf5e-4dff-b23e-09371a073b47",
+    "prefix": "VSO Kerndoel AM 33",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Rekenkundige middelen gebruiken in praktische situaties",
+    "description": "Rekenkundige middelen gebruiken in praktische situaties",
+    "title": "De leerling leert in praktische situaties problemen op te lossen met gebruik van rekenkundige middelen.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 33\n100e80ce-cf5e-4dff-b23e-09371a073b47\nRekenkundige middelen gebruiken in praktische situaties\nDe leerling leert in praktische situaties problemen op te lossen met gebruik van rekenkundige middelen.\nRekenkundige middelen gebruiken in praktische situaties\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "2c2b8134-7dde-4738-9607-6bd9ad333b69",
+    "prefix": "VSO Kerndoel AM 36",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Ruimtelijke redeneren",
+    "description": "Ruimtelijke redeneren",
+    "title": "De leerling leert ruimtelijk te redeneren en leert eenvoudige meetkundige begrippen te gebruiken in praktische situaties.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 36\n2c2b8134-7dde-4738-9607-6bd9ad333b69\nRuimtelijke redeneren\nDe leerling leert ruimtelijk te redeneren en leert eenvoudige meetkundige begrippen te gebruiken in praktische situaties.\nRuimtelijke redeneren\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "meet"
+    ]
+  },
+  {
+    "id": "4b65d91e-17e6-4c5d-a435-5d894a7219d8",
+    "prefix": "VSO Kerndoel AM 37",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meten en rekenen met maten",
+    "description": "Meten en rekenen met maten",
+    "title": "De leerling leert omgaan met in de praktijk veel voorkomende meetinstrumenten voor lengte, gewicht, inhoud en temperatuur en leert rekenen met maten en grootheden.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 37\n4b65d91e-17e6-4c5d-a435-5d894a7219d8\nMeten en rekenen met maten\nDe leerling leert omgaan met in de praktijk veel voorkomende meetinstrumenten voor lengte, gewicht, inhoud en temperatuur en leert rekenen met maten en grootheden.\nMeten en rekenen met maten\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "meten",
+      "meet",
+      "temperatuur",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "9ddb6566-b5be-431d-b0dc-f479406b2e9e",
+    "prefix": "VSO Kerndoel AM 39",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgaan met geld, betaalmiddelen",
+    "description": "Omgaan met geld, betaalmiddelen",
+    "title": "De leerling leert omgaan met geld en betaalmiddelen.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 39\n9ddb6566-b5be-431d-b0dc-f479406b2e9e\nOmgaan met geld, betaalmiddelen\nDe leerling leert omgaan met geld en betaalmiddelen.\nOmgaan met geld, betaalmiddelen\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "e4f1ef53-2ae2-4699-a747-061fd8fe5761",
+    "prefix": "VSO Kerndoel AM 40",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Ordening van gegevens in tabellen, grafieken, diagrammen",
+    "description": "Ordening van gegevens in tabellen, grafieken, diagrammen",
+    "title": "De leerling leert eenvoudige tabellen, grafieken en diagrammen te interpreteren en te maken.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 40\ne4f1ef53-2ae2-4699-a747-061fd8fe5761\nOrdening van gegevens in tabellen, grafieken, diagrammen\nDe leerling leert eenvoudige tabellen, grafieken en diagrammen te interpreteren en te maken.\nOrdening van gegevens in tabellen, grafieken, diagrammen\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "grafiek",
+      "tabel"
+    ]
+  },
+  {
+    "id": "fd2abd39-77c8-46d0-9596-bc1fcf4f52da",
+    "prefix": "VSO Kerndoel AM 42",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Hygiënisch handelen",
+    "description": "Hygiënisch handelen",
+    "title": "De leerling leert over aspecten van hygiëne en leert hygiënisch te handelen in de school-, leef- en werkomgeving.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 42\nfd2abd39-77c8-46d0-9596-bc1fcf4f52da\nHygiënisch handelen\nDe leerling leert over aspecten van hygiëne en leert hygiënisch te handelen in de school-, leef- en werkomgeving.\nHygiënisch handelen\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "e657a0cc-58b8-47e3-9da6-d6652c03dfad",
+    "prefix": "VSO Kerndoel AM 49",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Zorg voor veiligheid",
+    "description": "Zorg voor veiligheid",
+    "title": "De leerling leert over veiligheidsaspecten en leert veilig te handelen op school, thuis en op de werkplek.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel AM 49\ne657a0cc-58b8-47e3-9da6-d6652c03dfad\nZorg voor veiligheid\nDe leerling leert over veiligheidsaspecten en leert veilig te handelen op school, thuis en op de werkplek.\nZorg voor veiligheid\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "6c90d90a-a598-486f-a42c-8dc85de5c5f7",
+    "prefix": "VSO Kerndoel VA 72.3",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Materiaal en middelen keuze",
+    "description": "Materiaal en middelen keuze",
+    "title": "De leerling leert bij arbeidsmatige taken de juiste materialen en middelen op een doelmatige en doelgerichte manier in te zetten.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel VA 72.3\n6c90d90a-a598-486f-a42c-8dc85de5c5f7\nMateriaal en middelen keuze\nMateriaal en middelen keuze\nDe leerling leert bij arbeidsmatige taken de juiste materialen en middelen op een doelmatige en doelgerichte manier in te zetten.\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "c7085ea6-b56e-4bdb-8542-162cc952c6b8",
+    "prefix": "VSO Kerndoel VA 72.6",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Integer handelen",
+    "description": "Integer handelen",
+    "title": "De leerling leert ethisch en integer te handelen in beroepssituaties.",
+    "niveau": [
+      "vso am"
+    ],
+    "text": "VSO Kerndoel VA 72.6\nc7085ea6-b56e-4bdb-8542-162cc952c6b8\nInteger handelen\nInteger handelen\nDe leerling leert ethisch en integer te handelen in beroepssituaties.\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "81de4604-5a7c-4ebe-a4ae-82f6171615f6",
+    "prefix": "VSO Kerndoel DB 12",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Communiceren met eigen mogelijkheden",
+    "description": "Communiceren met eigen mogelijkheden",
+    "title": "De leerling leert te communiceren met voor hem geëigende middelen.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 12\n81de4604-5a7c-4ebe-a4ae-82f6171615f6\nCommuniceren met eigen mogelijkheden\nDe leerling leert te communiceren met voor hem geëigende middelen.\nCommuniceren met eigen mogelijkheden\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "025e27e4-37f1-4f94-a0d4-621fb3114663",
+    "prefix": "VSO Kerndoel DB 16",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Schrijven van korte teksten",
+    "description": "Schrijven van korte teksten",
+    "title": "De leerling leert zich schriftelijk begrijpelijk uit te drukken in korte eenvoudige tekst.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 16\n025e27e4-37f1-4f94-a0d4-621fb3114663\nSchrijven van korte teksten\nDe leerling leert zich schriftelijk begrijpelijk uit te drukken in korte eenvoudige tekst.\nSchrijven van korte teksten\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "79846213-e0df-4dda-8997-9b9e913a4fc9",
+    "prefix": "VSO Kerndoel DB 20",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Rekentaal gebruiken bij praktisch rekenen",
+    "description": "Rekentaal gebruiken bij praktisch rekenen",
+    "title": "De leerling leert passende reken-wiskundetaal gebruiken en werken met getallen in betekenisvolle praktische situaties.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 20\n79846213-e0df-4dda-8997-9b9e913a4fc9\nRekentaal gebruiken bij praktisch rekenen\nDe leerling leert passende reken-wiskundetaal gebruiken en werken met getallen in betekenisvolle praktische situaties.\nRekentaal gebruiken bij praktisch rekenen\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "b4e05e00-336e-44b3-82d7-08931b832b92",
+    "prefix": "VSO Kerndoel DB 21",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Hulpmiddelen gebruiken in rekensituaties",
+    "description": "Hulpmiddelen gebruiken in rekensituaties",
+    "title": "De leerling leert bij het oplossen van rekensituaties een hulpmiddel te gebruiken.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 21\nb4e05e00-336e-44b3-82d7-08931b832b92\nHulpmiddelen gebruiken in rekensituaties\nDe leerling leert bij het oplossen van rekensituaties een hulpmiddel te gebruiken.\nHulpmiddelen gebruiken in rekensituaties\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "a4434fd6-0efd-4451-9395-c10cf07ae67b",
+    "prefix": "VSO Kerndoel DB 22",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meten en maten",
+    "description": "Meten en maten",
+    "title": "De leerling leert omgaan met meetinstrumenten, maten en grootheden, orde van grootte en nauwkeurigheid.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 22\na4434fd6-0efd-4451-9395-c10cf07ae67b\nMeten en maten\nDe leerling leert omgaan met meetinstrumenten, maten en grootheden, orde van grootte en nauwkeurigheid.\nMeten en maten\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "meten",
+      "meet"
+    ]
+  },
+  {
+    "id": "bc4b39c5-968b-4ba4-b9b9-026112504b6e",
+    "prefix": "VSO Kerndoel DB 24",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgaan met geld, betaalmiddelen",
+    "description": "Omgaan met geld, betaalmiddelen",
+    "title": "De leerling leert omgaan met geld en betaalmiddelen.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 24\nbc4b39c5-968b-4ba4-b9b9-026112504b6e\nOmgaan met geld, betaalmiddelen\nDe leerling leert omgaan met geld en betaalmiddelen.\nOmgaan met geld, betaalmiddelen\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "fe3f1ff4-889b-4f2b-9daf-69f6cef185c8",
+    "prefix": "VSO Kerndoel DB 26",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Hygiënisch handelen",
+    "description": "Hygiënisch handelen",
+    "title": "De leerling leert over aspecten van hygiëne en leert hygiënisch te handelen in de eigen school-, leef- en werkomgeving.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 26\nfe3f1ff4-889b-4f2b-9daf-69f6cef185c8\nHygiënisch handelen\nDe leerling leert over aspecten van hygiëne en leert hygiënisch te handelen in de eigen school-, leef- en werkomgeving.\nHygiënisch handelen\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "a81f32cb-1472-4ae7-8b83-b54a18f96196",
+    "prefix": "VSO Kerndoel DB 54.3",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Materiaal en middelen keuze",
+    "description": "Materiaal en middelen keuze",
+    "title": "De leerling leert bij arbeidsmatige taken de juiste materialen en middelen op een doelmatige en doelgerichte manier in te zetten.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 54.3\na81f32cb-1472-4ae7-8b83-b54a18f96196\nMateriaal en middelen keuze\nMateriaal en middelen keuze\nDe leerling leert bij arbeidsmatige taken de juiste materialen en middelen op een doelmatige en doelgerichte manier in te zetten.\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "f5314859-3655-4c58-b4ca-b88cf98bc5a1",
+    "prefix": "VSO Kerndoel DB 54.6",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Integer handelen",
+    "description": "Integer handelen",
+    "title": "De leerling leert ethisch en integer te handelen in werksituaties.",
+    "niveau": [
+      "vso db"
+    ],
+    "text": "VSO Kerndoel DB 54.6\nf5314859-3655-4c58-b4ca-b88cf98bc5a1\nInteger handelen\nInteger handelen\nDe leerling leert ethisch en integer te handelen in werksituaties.\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "ae2a7b51-65e1-4186-b4ec-8355dba8cb80",
+    "prefix": "PO Kerndoel 43",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Weer en klimaat",
+    "description": "Weer en klimaat",
+    "title": "De leerlingen leren hoe je weer en klimaat kunt beschrijven met behulp van temperatuur, neerslag en wind.",
+    "niveau": [
+      "po"
+    ],
+    "text": "PO Kerndoel 43\nae2a7b51-65e1-4186-b4ec-8355dba8cb80\nWeer en klimaat\nDe leerlingen leren hoe je weer en klimaat kunt beschrijven met behulp van temperatuur, neerslag en wind.\nWeer en klimaat\nhttps://opendata.slo.nl/curriculum/uuid/efc344e0-4651-4c07-ad61-0091cb7aa69f\nprimair onderwijs\n512e4729-03a4-43a2-95ba-758071d1b725\npo\n1000\n",
+    "vak": "Oriëntatie op jezelf en de wereld",
+    "domein": "Natuur en techniek",
+    "matchedKeywords": [
+      "temperatuur",
+      "weer",
+      "klimaat",
+      "schrijven"
+    ]
+  },
+  {
+    "id": "bd54ffca-45c2-457e-9f48-651e6a121332",
+    "prefix": "VO Kerndoel 01",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Spreken en schrijven",
+    "description": "Spreken en schrijven",
+    "title": "De leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 01\nbd54ffca-45c2-457e-9f48-651e6a121332\nSpreken en schrijven\nDe leerling leert zich mondeling en schriftelijk begrijpelijk uit te drukken.\nSpreken en schrijven\nhttps://opendata.slo.nl/curriculum/uuid/fe8cc1d3-38ad-4de9-a3f4-3d820285241a\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "c7faa76d-b823-41f4-b868-0042234adcf8",
+    "prefix": "VO Kerndoel 05",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgaan met informatiebronnen",
+    "description": "Omgaan met informatiebronnen",
+    "title": "De leerling leert in schriftelijke en digitale bronnen informatie te zoeken, deze informatie te ordenen en te beoordelen op waarde voor hemzelf en anderen.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 05\nc7faa76d-b823-41f4-b868-0042234adcf8\nOmgaan met informatiebronnen\nDe leerling leert in schriftelijke en digitale bronnen informatie te zoeken, deze informatie te ordenen en te beoordelen op waarde voor hemzelf en anderen.\nOmgaan met informatiebronnen\nhttps://opendata.slo.nl/curriculum/uuid/460f9814-41e2-4b45-8c8d-32b71590ace8\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "cbd4ade3-157f-4d38-aae2-ff3b72cdd839",
+    "prefix": "VO Kerndoel 09",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Planmatig werken met taal",
+    "description": "Planmatig werken met taal",
+    "title": "De leerling leert taalactiviteiten (spreken, luisteren, schrijven en lezen) planmatig voor te bereiden en uit te voeren.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 09\ncbd4ade3-157f-4d38-aae2-ff3b72cdd839\nPlanmatig werken met taal\nDe leerling leert taalactiviteiten (spreken, luisteren, schrijven en lezen) planmatig voor te bereiden en uit te voeren.\nPlanmatig werken met taal\nhttps://opendata.slo.nl/curriculum/uuid/b6a9ddbb-ff6c-49dd-b9a7-8ab59c09176c\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "schrijven"
+    ]
+  },
+  {
+    "id": "7fd48be1-dbb2-48b2-a552-1caf9b6dda26",
+    "prefix": "VO Kerndoel 14",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Omgaan met informatiebronnen",
+    "description": "Omgaan met informatiebronnen",
+    "title": "De leerling leert in Engelstalige schriftelijke en digitale bronnen informatie te zoeken, te ordenen en te beoordelen op waarde voor hemzelf en anderen.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 14\n7fd48be1-dbb2-48b2-a552-1caf9b6dda26\nOmgaan met informatiebronnen\nDe leerling leert in Engelstalige schriftelijke en digitale bronnen informatie te zoeken, te ordenen en te beoordelen op waarde voor hemzelf en anderen.\nOmgaan met informatiebronnen\nhttps://opendata.slo.nl/curriculum/uuid/beedaf27-e6ff-45c1-9a92-27a21ffb9a65\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "67576835-17d8-4f43-a636-829d3e0d7671",
+    "prefix": "VO Kerndoel 23",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Exact en schattend rekenen",
+    "description": "Exact en schattend rekenen",
+    "title": "De leerling leert exact en schattend rekenen en redeneren op basis van inzicht in nauwkeurigheid, orde van grootte, en marges die in een gegeven situatie passend zijn.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 23\n67576835-17d8-4f43-a636-829d3e0d7671\nDe leerling leert exact en schattend rekenen en redeneren op basis van inzicht in nauwkeurigheid, orde van grootte, en marges die in een gegeven situatie passend zijn.\nExact en schattend rekenen\nExact en schattend rekenen\nhttps://opendata.slo.nl/curriculum/uuid/52552e12-a168-4431-8ef8-d90462c7ad25\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "83026f39-9d22-4822-b43e-5c65ac812506",
+    "prefix": "VO Kerndoel 24",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meten en metriek stelsel",
+    "description": "Meten en metriek stelsel",
+    "title": "De leerling leert meten, leert structuur en samenhang doorzien van het metriek stelsel en leert rekenen met maten voor grootheden die gangbaar zijn in relevante toepassingen.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 24\n83026f39-9d22-4822-b43e-5c65ac812506\nMeten en metriek stelsel\nDe leerling leert meten, leert structuur en samenhang doorzien van het metriek stelsel en leert rekenen met maten voor grootheden die gangbaar zijn in relevante toepassingen.\nMeten en metriek stelsel\nhttps://opendata.slo.nl/curriculum/uuid/61e826e8-519d-428a-9f82-90e791d474b7\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "meten",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "5832c312-85a0-4db5-b836-fec0dbb791a0",
+    "prefix": "VO Kerndoel 25",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Verbanden visualiseren en formaliseren",
+    "description": "Verbanden visualiseren en formaliseren",
+    "title": "De leerling leert informele notaties, schematische voorstellingen, tabellen, grafieken en formules te gebruiken om greep te krijgen op verbanden tussen grootheden en variabelen.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 25\n5832c312-85a0-4db5-b836-fec0dbb791a0\nVerbanden visualiseren en formaliseren\nDe leerling leert informele notaties, schematische voorstellingen, tabellen, grafieken en formules te gebruiken om greep te krijgen op verbanden tussen grootheden en variabelen.\nVerbanden visualiseren en formaliseren\nhttps://opendata.slo.nl/curriculum/uuid/070cf703-9914-492d-8893-0a39ccec17db\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "grafiek",
+      "tabel"
+    ]
+  },
+  {
+    "id": "1e3af19f-b357-4bb4-b495-93357397e8c2",
+    "prefix": "VO Kerndoel 26",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Werken met en redeneren over vormen",
+    "description": "Werken met en redeneren over vormen",
+    "title": "De leerling leert te werken met platte en ruimtelijke vormen en structuren, leert daarvan afbeeldingen te maken en deze te interpreteren en leert met hun eigenschappen en afmetingen te rekenen en redeneren.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 26\n1e3af19f-b357-4bb4-b495-93357397e8c2\nWerken met en redeneren over vormen\nDe leerling leert te werken met platte en ruimtelijke vormen en structuren, leert daarvan afbeeldingen te maken en deze te interpreteren en leert met hun eigenschappen en afmetingen te rekenen en redeneren.\nWerken met en redeneren over vormen\nhttps://opendata.slo.nl/curriculum/uuid/cef093c3-1809-4f37-96ab-a986dce94599\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "rekenen"
+    ]
+  },
+  {
+    "id": "f515e0a8-27ff-413c-adfb-b9c63de2bd39",
+    "prefix": "VO Kerndoel 27",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Ordenen van gegevens",
+    "description": "Ordenen van gegevens",
+    "title": "De leerling leert gegevens systematisch te beschrijven, ordenen en visualiseren en leert gegevens, representaties en conclusies kritisch te beoordelen.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 27\nf515e0a8-27ff-413c-adfb-b9c63de2bd39\nOrdenen van gegevens\nDe leerling leert gegevens systematisch te beschrijven, ordenen en visualiseren en leert gegevens, representaties en conclusies kritisch te beoordelen.\nOrdenen van gegevens\nhttps://opendata.slo.nl/curriculum/uuid/f23a0fc6-5b0a-4cea-a982-4562520eada3\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "schrijven",
+      "delen"
+    ]
+  },
+  {
+    "id": "dc3e5cb7-b3c7-4642-9689-830a8f665842",
+    "prefix": "VO Kerndoel 28",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Onderzoek leren doen",
+    "description": "Onderzoek leren doen",
+    "title": "De leerling leert vragen over onderwerpen uit het brede leergebied om te zetten in onderzoeksvragen, een dergelijk onderzoek over een natuurwetenschappelijk onderwerp uit te voeren en de uitkomsten daarvan te presenteren.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 28\ndc3e5cb7-b3c7-4642-9689-830a8f665842\nOnderzoek leren doen\nDe leerling leert vragen over onderwerpen uit het brede leergebied om te zetten in onderzoeksvragen, een dergelijk onderzoek over een natuurwetenschappelijk onderwerp uit te voeren en de uitkomsten daarvan te presenteren.\nOnderzoek leren doen\nhttps://opendata.slo.nl/curriculum/uuid/477f29ac-dfd9-4497-8456-95956422a44e\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "21096fba-b47f-414b-a250-ed7ee45093cd",
+    "prefix": "VO Kerndoel 32",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Theorieën en modellen",
+    "description": "Theorieën en modellen",
+    "title": "De leerling leert te werken met theorieën en modellen door onderzoek te doen naar natuurkundige en scheikundige verschijnselen als elektriciteit, geluid, licht, beweging, energie en materie.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 32\n21096fba-b47f-414b-a250-ed7ee45093cd\nTheorieën en modellen\nDe leerling leert te werken met theorieën en modellen door onderzoek te doen naar natuurkundige en scheikundige verschijnselen als elektriciteit, geluid, licht, beweging, energie en materie.\nTheorieën en modellen\nhttps://opendata.slo.nl/curriculum/uuid/faa2483a-4230-432a-ab81-67437ff58a99\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "da377c1d-2c4d-4f42-b901-dc9e496dbb4d",
+    "prefix": "VO Kerndoel 33",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Techniek",
+    "description": "Techniek",
+    "title": "De leerling leert door onderzoek kennis te verwerven over voor hem relevante technische producten en systemen, leert deze kennis naar waarde te schatten en op planmatige wijze een technisch product te ontwerpen en te maken.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 33\nda377c1d-2c4d-4f42-b901-dc9e496dbb4d\nTechniek\nDe leerling leert door onderzoek kennis te verwerven over voor hem relevante technische producten en systemen, leert deze kennis naar waarde te schatten en op planmatige wijze een technisch product te ontwerpen en te maken.\nTechniek\nhttps://opendata.slo.nl/curriculum/uuid/0d102eae-8853-43a3-8788-5e26d80564b7\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "ea07385d-c3b0-4799-90e1-8d57977d3a69",
+    "prefix": "VO Kerndoel 39",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Onderzoek leren doen",
+    "description": "Onderzoek leren doen",
+    "title": "De leerling leert een eenvoudig onderzoek uit te voeren naar een actueel maatschappelijk verschijnsel en de uitkomsten daarvan te presenteren.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 39\nea07385d-c3b0-4799-90e1-8d57977d3a69\nOnderzoek leren doen\nDe leerling leert een eenvoudig onderzoek uit te voeren naar een actueel maatschappelijk verschijnsel en de uitkomsten daarvan te presenteren.\nOnderzoek leren doen\nhttps://opendata.slo.nl/curriculum/uuid/6458ab99-7837-450f-8685-308b46997112\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "30b3a944-4b2a-4316-9eb5-506291270aa7",
+    "prefix": "VO Kerndoel 48",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Produceren van kunst",
+    "description": "Produceren van kunst",
+    "title": "De leerling leert door het gebruik van elementaire vaardigheden de zeggingskracht van verschillende kunstzinnige disciplines te onderzoeken en toe te passen om eigen gevoelens uit te drukken, ervaringen vast te leggen, verbeelding vorm te geven en communicatie te bewerkstelligen.",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 48\n30b3a944-4b2a-4316-9eb5-506291270aa7\nProduceren van kunst\nDe leerling leert door het gebruik van elementaire vaardigheden de zeggingskracht van verschillende kunstzinnige disciplines te onderzoeken en toe te passen om eigen gevoelens uit te drukken, ervaringen vast te leggen, verbeelding vorm te geven en communicatie te bewerkstelligen.\nProduceren van kunst\nhttps://opendata.slo.nl/curriculum/uuid/7da3a86c-29b8-4c65-8a6c-894b2e65c5fc\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "onderzoek"
+    ]
+  },
+  {
+    "id": "6d41186f-bcad-4697-8b98-cee942446864",
+    "prefix": "VO Kerndoel 51",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Verslag doen van ervaringen",
+    "description": "Verslag doen van ervaringen",
+    "title": "De leerling leert, met behulp van visuele of auditieve middelen, verslag te doen van deelname aan kunstzinnige activiteiten (als toeschouwer en als deelnemer).",
+    "niveau": [
+      "ob vo",
+      "vso vo"
+    ],
+    "text": "VO Kerndoel 51\n6d41186f-bcad-4697-8b98-cee942446864\nVerslag doen van ervaringen\nDe leerling leert, met behulp van visuele of auditieve middelen, verslag te doen van deelname aan kunstzinnige activiteiten (als toeschouwer en als deelnemer).\nVerslag doen van ervaringen\nhttps://opendata.slo.nl/curriculum/uuid/26f2e674-ca2e-489d-b5ee-18b3a9b17065\n35715b0c-ad0c-46ab-ab1a-1387bb046486\n4100\nob vo\nOnderbouw voortgezet onderwijs\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "1fab234f-0de0-4c81-acd0-35e49c4c1a38",
+    "prefix": "SO nl/ml Kerndoel LS 47",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meetkundige problemen",
+    "description": "Meetkundige problemen",
+    "title": "De leerlingen leren eenvoudige meetkundige problemen op te lossen.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 47\n1fab234f-0de0-4c81-acd0-35e49c4c1a38\nMeetkundige problemen\nDe leerlingen leren eenvoudige meetkundige problemen op te lossen.\nMeetkundige problemen\nhttps://opendata.slo.nl/curriculum/uuid/54e49a11-cd0a-4519-ac01-7b8ec5d4d763\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Meten en meetkunde",
+    "matchedKeywords": [
+      "meet"
+    ]
+  },
+  {
+    "id": "f4b825b6-3399-439e-becf-99e434e3eaec",
+    "prefix": "SO nl/ml Kerndoel LS 48",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Meten en rekenen",
+    "description": "Meten en rekenen",
+    "title": "De leerlingen leren meten en leren te rekenen met eenheden en maten, zoals bij tijd, geld, lengte, omtrek, oppervlakte, inhoud, gewicht, snelheid en temperatuur.",
+    "niveau": [
+      "so nl/ml"
+    ],
+    "text": "SO nl/ml Kerndoel LS 48\nf4b825b6-3399-439e-becf-99e434e3eaec\nMeten en rekenen\nDe leerlingen leren meten en leren te rekenen met eenheden en maten, zoals bij tijd, geld, lengte, omtrek, oppervlakte, inhoud, gewicht, snelheid en temperatuur.\nMeten en rekenen\nhttps://opendata.slo.nl/curriculum/uuid/903da933-56e3-4f36-a9fb-8cc69c5ff453\nspeciaal onderwijs normaal lerend/moeilijk lerend\nf9b25c20-9017-425b-8d3c-360ab6b5c222\nso nl/ml\n0002\n",
+    "vak": "Rekenen en wiskunde",
+    "domein": "Meten en meetkunde",
+    "matchedKeywords": [
+      "meten",
+      "temperatuur",
+      "rekenen"
+    ]
+  },
+  {
+    "id": "0c3bae8e-cd42-4960-847c-69ea39746df8",
+    "prefix": "VSO Kerndoel LO 3",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Leren leren, informatie zoeken, beoordelen en gebruiken",
+    "description": "Leren leren, informatie zoeken, beoordelen en gebruiken",
+    "title": "De leerling leert verschillende soorten informatie te zoeken, te beoordelen en te gebruiken.",
+    "niveau": [
+      "vso",
+      "vso am",
+      "vso db",
+      "vso vo"
+    ],
+    "text": "VSO Kerndoel LO 3\n0c3bae8e-cd42-4960-847c-69ea39746df8\nLeren leren, informatie zoeken, beoordelen en gebruiken\nLeren leren, informatie zoeken, beoordelen en gebruiken\nDe leerling leert verschillende soorten informatie te zoeken, te beoordelen en te gebruiken.\nhttps://opendata.slo.nl/curriculum/uuid/ac7ef88b-8488-4063-b469-ee6617f8ee63\nvoortgezet speciaal onderwijs\ndbbc3e87-a848-4425-912a-d494e43e5e59\nvso\n1550\n\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Leren leren",
+    "matchedKeywords": [
+      "delen"
+    ]
+  },
+  {
+    "id": "b21b715d-d58c-4b48-833d-77e059b37d0d",
+    "prefix": "VSO Kerndoel LO 5",
+    "type": "Kerndoel",
+    "kerndoelLabel": "Leren taken uitvoeren, praktisch redzaam en weerbaar gedrag",
+    "description": "Leren taken uitvoeren, praktisch redzaam en weerbaar gedrag",
+    "title": "De leerling leert zich redzaam en weerbaar te gedragen bij de uitvoering van dagelijkse activiteiten.",
+    "niveau": [
+      "vso",
+      "vso am",
+      "vso db",
+      "vso vo"
+    ],
+    "text": "VSO Kerndoel LO 5\nb21b715d-d58c-4b48-833d-77e059b37d0d\nLeren taken uitvoeren, praktisch redzaam en weerbaar gedrag\nLeren taken uitvoeren, praktisch redzaam en weerbaar gedrag\nDe leerling leert zich redzaam en weerbaar te gedragen bij de uitvoering van dagelijkse activiteiten.\nhttps://opendata.slo.nl/curriculum/uuid/3502e44e-78e7-4766-aaf5-5a7cbc8ab330\nvoortgezet speciaal onderwijs\ndbbc3e87-a848-4425-912a-d494e43e5e59\nvso\n1550\n\nvoortgezet speciaal onderwijs arbeidsmarkt\nbdc4744f-79df-4795-8795-2fee50c7416a\nvso am\n1552\n\nvoortgezet speciaal onderwijs dagbesteding\nd617dd33-ec39-479f-ac9f-4ab219cab54d\nvso db\n1551\n\nvoortgezet speciaal onderwijs vervolgonderwijs\n35ca5594-679e-4c7b-a178-88322dce8971\nvso vo\n1553\n",
+    "vak": "Leergebied overstijgende vaardigheden",
+    "domein": "Leren taken uitvoeren",
+    "matchedKeywords": [
+      "weer"
+    ]
+  }
+]

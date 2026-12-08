@@ -1,0 +1,9 @@
+@prefix sd: <https://muze.nl/ns/spiral-developer#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix project: <https://github.com/Hoxolotl/Nello#> .
+
+project:WPF-20261208-P9JHG-3
+    a sd:WarningProfile ;
+    dcterms:identifier "WPF-20261208-P9JHG-3" ;
+    sd:repositoryPath ".spiral/warning-profiles/human-impact-and-epistemic.md" ;
+    sd:status sd:Active .
