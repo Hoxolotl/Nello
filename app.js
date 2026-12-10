@@ -85,8 +85,8 @@ async function onMatch() {
   els.match.disabled = true
   els.loader.hidden = false
   els.resultsCard.hidden = true
-  // Deliberate ~2s UX delay with loader before results appear.
-  await new Promise((resolve) => setTimeout(resolve, 2000))
+  // Deliberate ~1s UX delay with loader before results appear.
+  await new Promise((resolve) => setTimeout(resolve, 1000))
   pendingMatches = matchKerndoelen(entities, description, { limit: 25, niveaus: selectedNiveaus() }).map((m) => ({
     id: m.id,
     prefix: m.prefix,
