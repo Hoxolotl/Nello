@@ -9,7 +9,6 @@ const STORAGE_KEY = 'nello.v1.projects'
 const els = {
   ai: document.getElementById('ai-select'),
   description: document.getElementById('description'),
-  loadExample: document.getElementById('load-example'),
   match: document.getElementById('match'),
   niveauChecks: document.getElementById('niveau-checks'),
   resultsCard: document.getElementById('results-card'),
@@ -38,7 +37,9 @@ async function init() {
   const res = await fetch('data/kerndoelen.json')
   entities = await res.json()
   renderNiveauChecks()
-  els.loadExample.addEventListener('click', loadExample)
+  document.querySelectorAll('button[data-description]').forEach((btn) => {
+    btn.addEventListener('click', () => loadExample(btn.dataset.description))
+  })
   els.match.addEventListener('click', onMatch)
   els.save.addEventListener('click', onSave)
   els.clearAll.addEventListener('click', onClearAll)
@@ -69,8 +70,8 @@ function selectedNiveaus() {
   return [...els.niveauChecks.querySelectorAll('input:checked')].map((cb) => cb.value)
 }
 
-async function loadExample() {
-  const res = await fetch('tests/descriptions/pond-temperature.md')
+async function loadExample(path) {
+  const res = await fetch(path)
   els.description.value = (await res.text()).trim()
 }
 
