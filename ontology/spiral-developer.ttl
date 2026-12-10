@@ -1,0 +1,167 @@
+@prefix sd: <https://muze.nl/ns/spiral-developer#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Vendored copy of the Spiral Developer vocabulary.
+# Source: muze-labs/spiral-developer ontology/spiral-developer.ttl @ b3c1bceb3a5a9d93c08797d12bfb5ff7ba144fc3
+# (local reference checkout: /Volumes/darknas/Documents/Projects/spiral-developer).
+# The causal graph is the union of .spiral/**/*.ttl plus this vocabulary;
+# vendored here so git-tree-based integration validation sees it.
+
+sd:
+    a owl:Ontology ;
+    dcterms:title "Spiral Developer causal artifact vocabulary" ;
+    dcterms:description "A deliberately small vocabulary for version-controlled causal traceability in AI-native software development." .
+
+sd:Artifact a rdfs:Class ; rdfs:label "Artifact" .
+sd:Culture a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Culture" .
+sd:WarningProfile a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Warning profile" ; rdfs:comment "Explicit, versioned, replaceable lens for surfacing consequential patterns that deserve inspection without automatically making them hard constraints." .
+sd:ProjectContext a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Project context" .
+sd:Source a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Source" ; rdfs:comment "Durable identity or capture of origin evidence: what was actually expressed, observed, received, or mandated." .
+sd:Understanding a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Understanding" ; rdfs:comment "Durable interpretation claim about what upstream source/evidence means for the project." .
+sd:Request a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Request" .
+sd:Feedback a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Feedback" .
+sd:Design a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Design" .
+sd:Implementation a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Implementation" .
+sd:VerificationEvidence a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Verification evidence" .
+sd:AcceptanceEvidence a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Acceptance evidence" .
+sd:LegacyContext a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Legacy context" .
+sd:Defect a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Defect" .
+sd:Cycle a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Cycle" ; rdfs:comment "Outer human-visible learning/integration boundary for one coherent project goal; may contain multiple causal artifacts and semantic commits without implying a task ontology." .
+sd:ExternalConstraint a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "External constraint" .
+sd:Risk a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Risk" .
+sd:Lesson a rdfs:Class ; rdfs:subClassOf sd:Artifact ; rdfs:label "Lesson" ; rdfs:comment "Evidence-informed, defeasible generalization that may change project practice, culture, or the Spiral process." .
+
+sd:ArtifactReference a rdfs:Class ;
+    rdfs:label "Artifact reference" ;
+    rdfs:comment "Reference to a specific historical version of an artifact, identified by stable artifact IRI plus Git commit hash and optional fragment." .
+
+sd:repositoryPath a rdf:Property ;
+    rdfs:domain sd:Artifact ;
+    rdfs:range xsd:string ;
+    rdfs:label "repository path" .
+
+sd:status a rdf:Property ;
+    rdfs:domain sd:Artifact ;
+    rdfs:range sd:ArtifactStatus ;
+    rdfs:label "status" .
+
+sd:artifact a rdf:Property ;
+    rdfs:domain sd:ArtifactReference ;
+    rdfs:range sd:Artifact ;
+    rdfs:label "artifact" .
+
+sd:gitCommit a rdf:Property ;
+    rdfs:domain sd:ArtifactReference ;
+    rdfs:range xsd:string ;
+    rdfs:label "Git commit" ;
+    rdfs:comment "Full Git commit hash containing the referenced artifact version." .
+
+sd:fragment a rdf:Property ;
+    rdfs:domain sd:ArtifactReference ;
+    rdfs:range xsd:string ;
+    rdfs:label "fragment" .
+
+sd:provenanceConfidence a rdf:Property ;
+    rdfs:domain sd:Artifact ;
+    rdfs:range sd:ProvenanceConfidence ;
+    rdfs:label "provenance confidence" .
+
+sd:sourceAvailability a rdf:Property ;
+    rdfs:domain sd:Source ;
+    rdfs:range sd:SourceAvailability ;
+    rdfs:label "source availability" ;
+    rdfs:comment "Whether the primary origin evidence is retained in the project, externally referenced, or unavailable." .
+
+sd:implementationLocation a rdf:Property ;
+    rdfs:domain sd:Implementation ;
+    rdfs:range xsd:string ;
+    rdfs:label "implementation location" ;
+    rdfs:comment "Repeatable repository path/symbol locator for code embodying this implementation concern. Locations may overlap across implementation artifacts." .
+
+sd:implementationChangeKind a rdf:Property ;
+    rdfs:domain sd:Implementation ;
+    rdfs:range sd:ImplementationChangeKind ;
+    rdfs:label "implementation change kind" ;
+    rdfs:comment "Intended semantic character of this implementation version relative to the predecessor version(s) referenced by sd:transforms." .
+
+sd:riskHorizon a rdf:Property ;
+    rdfs:domain sd:Risk ;
+    rdfs:range sd:RiskHorizon ;
+    rdfs:label "risk horizon" .
+
+sd:historicalReference a rdf:Property ;
+    rdfs:domain sd:Artifact ;
+    rdfs:range sd:ArtifactReference ;
+    rdfs:label "historical version reference" ;
+    rdfs:comment "Reference to an exact artifact version that must already exist in Git history when the referring artifact version is committed. This groups integrity semantics without implying that every historical relation is current causal justification." .
+
+sd:causalReference a rdf:Property ;
+    rdfs:subPropertyOf sd:historicalReference ;
+    rdfs:domain sd:Artifact ;
+    rdfs:range sd:ArtifactReference ;
+    rdfs:label "causal reference" .
+
+sd:derivedFrom a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "derived from" .
+sd:interprets a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "interprets" ; rdfs:comment "Links an Understanding to the exact upstream source, observation, feedback, legacy claim, or other evidence version it interprets." .
+sd:satisfies a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "satisfies" .
+sd:supports a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "supports" .
+sd:constrainedBy a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "constrained by" .
+sd:shapedBy a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "shaped by" ; rdfs:comment "A current design or implementation choice was materially influenced by this exact culture/preference version without implying that the preference was a hard constraint." .
+sd:adoptsCulture a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:domain sd:ProjectContext ; rdfs:label "adopts culture" ; rdfs:comment "Links project context to an exact culture profile/version that is intentionally active for the project." .
+sd:adoptsWarningProfile a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:domain sd:ProjectContext ; rdfs:label "adopts warning profile" ; rdfs:comment "Links project context to an exact warning-profile version that is intentionally active as a replaceable inspection lens. Adoption does not make every signal a hard constraint or automatic blocker." .
+sd:implements a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "implements" .
+sd:verifies a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "verifies" .
+sd:accepts a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "accepts" .
+sd:observes a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "observes" .
+sd:supersedes a rdf:Property ; rdfs:subPropertyOf sd:causalReference ; rdfs:label "supersedes" .
+
+# Historical transition relations are deliberately separate from sd:causalReference.
+# They explain evolution through time, not which causes still justify current semantics.
+sd:transforms a rdf:Property ;
+    rdfs:subPropertyOf sd:historicalReference ;
+    rdfs:domain sd:Artifact ;
+    rdfs:range sd:ArtifactReference ;
+    rdfs:label "transforms" ;
+    rdfs:comment "Links an artifact version to exact predecessor artifact version(s) it materially revised, moved, replaced, split, merged, refactored, or explicitly reconciled. Implementations use the same relation for implementation lineage." .
+
+sd:changeCausedBy a rdf:Property ;
+    rdfs:subPropertyOf sd:historicalReference ;
+    rdfs:domain sd:Implementation ;
+    rdfs:range sd:ArtifactReference ;
+    rdfs:label "change caused by" ;
+    rdfs:comment "Links an implementation version to the exact artifact version(s) that caused this transition. Transition provenance is historical and must not automatically be treated as current justification." .
+
+sd:ArtifactStatus a rdfs:Class ; rdfs:label "Artifact status" .
+sd:Draft a sd:ArtifactStatus ; rdfs:label "draft" .
+sd:Active a sd:ArtifactStatus ; rdfs:label "active" .
+sd:Accepted a sd:ArtifactStatus ; rdfs:label "accepted" .
+sd:Suspect a sd:ArtifactStatus ; rdfs:label "suspect" .
+sd:Superseded a sd:ArtifactStatus ; rdfs:label "superseded" .
+sd:Rejected a sd:ArtifactStatus ; rdfs:label "rejected" .
+
+sd:ProvenanceConfidence a rdfs:Class ; rdfs:label "Provenance confidence" .
+sd:Explicit a sd:ProvenanceConfidence ; rdfs:label "explicit" .
+sd:Evidenced a sd:ProvenanceConfidence ; rdfs:label "evidenced" .
+sd:Inferred a sd:ProvenanceConfidence ; rdfs:label "inferred" .
+sd:Unknown a sd:ProvenanceConfidence ; rdfs:label "unknown" .
+
+sd:SourceAvailability a rdfs:Class ; rdfs:label "Source availability" .
+sd:Retained a sd:SourceAvailability ; rdfs:label "retained" .
+sd:Referenced a sd:SourceAvailability ; rdfs:label "referenced" .
+sd:Unavailable a sd:SourceAvailability ; rdfs:label "unavailable" .
+
+sd:ImplementationChangeKind a rdfs:Class ; rdfs:label "Implementation change kind" .
+sd:BehaviorPreservingChange a sd:ImplementationChangeKind ; rdfs:label "behavior-preserving change" .
+sd:SemanticChange a sd:ImplementationChangeKind ; rdfs:label "semantic change" .
+sd:MixedChange a sd:ImplementationChangeKind ; rdfs:label "mixed change" .
+sd:UnknownChange a sd:ImplementationChangeKind ; rdfs:label "unknown change" .
+
+sd:RiskHorizon a rdfs:Class ; rdfs:label "Risk horizon" .
+sd:Blocker a sd:RiskHorizon ; rdfs:label "blocker" .
+sd:NearTerm a sd:RiskHorizon ; rdfs:label "near-term" .
+sd:Deferred a sd:RiskHorizon ; rdfs:label "deferred" .
+sd:Existential a sd:RiskHorizon ; rdfs:label "existential" .

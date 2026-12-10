@@ -1,0 +1,14 @@
+@prefix sd: <https://muze.nl/ns/spiral-developer#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix project: <https://github.com/Hoxolotl/Nello#> .
+
+project:REQ-20261208-P9JHG-6
+    a sd:Request ;
+    dcterms:identifier "REQ-20261208-P9JHG-6" ;
+    sd:repositoryPath ".spiral/requests/REQ-20261208-P9JHG-6.md" ;
+    sd:status sd:Active ;
+    sd:derivedFrom [
+        a sd:ArtifactReference ;
+        sd:artifact project:SRC-20261208-P9JHG-4 ;
+        sd:gitCommit "7433999573ffb9ef2649d1afbd01547bec95fd65"
+    ] .
