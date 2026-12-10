@@ -49,8 +49,18 @@ check(
 
 // Niveau selection (section "3. Kies je niveau"): available niveaus come from
 // the bundled data; a selection restricts results to entities of those niveaus.
-const niveaus = availableNiveaus(entities).map((n) => n.title)
+const niveauGroups = availableNiveaus(entities)
+const niveaus = niveauGroups.flatMap((g) => g.items.map((n) => n.title))
 check('available niveaus include po and ob vwo (from the database)', niveaus.includes('po') && niveaus.includes('ob vwo'))
+check(
+  'niveaus are grouped into tree columns (po group, ob/bb vo groups, so, vso)',
+  niveauGroups.some((g) => g.items.some((n) => n.title === 'po')) &&
+    niveauGroups.some((g) => g.items.some((n) => n.title === 'ob vwo')) &&
+    niveauGroups.some((g) => g.items.some((n) => n.title === 'bb vwo')) &&
+    niveauGroups.some((g) => g.items.some((n) => n.title === 'so')) &&
+    niveauGroups.some((g) => g.items.some((n) => n.title === 'vso')) &&
+    niveauGroups.every((g) => g.items.length > 0)
+)
 const pondDesc = fs.readFileSync(path.join(root, 'tests/descriptions/pond-temperature.md'), 'utf8')
 const poHits = matchKerndoelen(entities, pondDesc, { limit: 25, niveaus: ['po'] })
 const bbVwoHits = matchKerndoelen(entities, pondDesc, { limit: 25, niveaus: ['bb vwo'] })

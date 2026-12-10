@@ -77,9 +77,26 @@ textarea:focus-visible {
 }
 
 .nello-niveau-checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+  gap: var(--ds-space);
+}
+.nello-niveau-col {
+  border: 1px solid var(--muze-line);
+  border-radius: 4px;
+  padding: var(--ds-space-d2) var(--ds-space-d2) var(--ds-space-d2) var(--ds-space);
+  margin: 0;
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--ds-space-d2) var(--ds-space);
+  flex-direction: column;
+  gap: var(--ds-space-d3);
+}
+.nello-niveau-col legend {
+  font-family: var(--muze-sans);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muze-accent);
+  padding: 0 var(--ds-space-d4);
 }
 
 /* Space between the niveau checkboxes and the match button below them. */

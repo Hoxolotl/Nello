@@ -103,9 +103,22 @@ export function matchKerndoelen(entities, description, { limit = 25, niveaus = n
   return hits.slice(0, limit)
 }
 
-// All niveau values available in the bundled data, in a sensible display
-// order (po/fase/ob/bb first, then so/vso, then the rest alphabetically).
-const NIVEAU_ORDER = ['po', 'fase 1', 'fase 2', 'fase 3', 'fase 4', 'fase 5', 'ob vo', 'ob vmbo', 'ob vmbo bb', 'ob vmbo kb', 'ob vmbo gl', 'ob vmbo tl', 'ob havo', 'ob vwo', '3 h/v', 'bb vmbo', 'bb vmbo bb', 'bb vmbo kb', 'bb vmbo gl', 'bb vmbo tl', 'bb havo', 'bb vwo', 'so', 'so nl/ml', 'so zml/mb', 'vso', 'vso vo', 'vso am', 'vso db', 'pro']
+// All niveau values available in the bundled data, grouped into columns that
+// follow the niveau tree (po / onderbouw vo / bovenbouw vo / so / vso), so the
+// checkbox list reads as one column per branch instead of a flat list.
+const NIVEAU_GROUPS = [
+  { group: 'Primair onderwijs', titles: ['po', 'fase 1', 'fase 2', 'fase 3', 'pro'] },
+  {
+    group: 'Onderbouw vo',
+    titles: ['ob vo', 'ob vmbo', 'ob vmbo bb', 'ob vmbo kb', 'ob vmbo gl', 'ob vmbo tl', 'ob havo', 'ob vwo', '3 h/v', 'fase 4'],
+  },
+  {
+    group: 'Bovenbouw vo',
+    titles: ['bb vmbo', 'bb vmbo bb', 'bb vmbo kb', 'bb vmbo gl', 'bb vmbo tl', 'bb havo', 'bb vwo', 'fase 5'],
+  },
+  { group: 'Speciaal onderwijs', titles: ['so', 'so nl/ml', 'so zml/mb'] },
+  { group: 'Voortgezet speciaal onderwijs', titles: ['vso', 'vso vo', 'vso am', 'vso db'] },
+]
 
 export function availableNiveaus(entities) {
   const labels = {}
@@ -117,13 +130,13 @@ export function availableNiveaus(entities) {
       labels[n] = e.niveauLabels?.[n] ?? null
     }
   }
-  const order = (a, b) => {
-    const ia = NIVEAU_ORDER.indexOf(a)
-    const ib = NIVEAU_ORDER.indexOf(b)
-    if (ia !== -1 || ib !== -1) return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib)
-    return a.localeCompare(b)
-  }
-  return [...seen].sort(order).map((title) => ({ title, label: labels[title] }))
+  const groups = NIVEAU_GROUPS.map((g) => ({
+    group: g.group,
+    items: g.titles.filter((t) => seen.has(t)).map((title) => ({ title, label: labels[title] })),
+  })).filter((g) => g.items.length)
+  const rest = [...seen].filter((t) => !NIVEAU_GROUPS.some((g) => g.titles.includes(t))).sort((a, b) => a.localeCompare(b))
+  if (rest.length) groups.push({ group: 'Overig', items: rest.map((title) => ({ title, label: labels[title] })) })
+  return groups
 }
 
 // Official SLO opendata API base; each kerndoel links to its uuid resource.

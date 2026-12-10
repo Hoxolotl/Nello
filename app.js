@@ -51,21 +51,29 @@ async function init() {
 }
 
 function renderNiveauChecks() {
-  const niveaus = availableNiveaus(entities)
+  const groups = availableNiveaus(entities)
   els.niveauChecks.replaceChildren(
-    ...niveaus.map((n) => {
-      const id = `niveau-${n.title.replace(/[^a-z0-9]+/gi, '-')}`
-      const label = document.createElement('label')
-      label.className = 'nello-niveau-check'
-      label.htmlFor = id
-      const cb = document.createElement('input')
-      cb.type = 'checkbox'
-      cb.id = id
-      cb.value = n.title
-      const text = document.createElement('span')
-      text.textContent = n.label ? `${n.title} — ${n.label}` : n.title
-      label.append(cb, text)
-      return label
+    ...groups.map((g) => {
+      const col = document.createElement('fieldset')
+      col.className = 'nello-niveau-col'
+      const legend = document.createElement('legend')
+      legend.textContent = g.group
+      col.append(legend)
+      for (const n of g.items) {
+        const id = `niveau-${n.title.replace(/[^a-z0-9]+/gi, '-')}`
+        const label = document.createElement('label')
+        label.className = 'nello-niveau-check'
+        label.htmlFor = id
+        const cb = document.createElement('input')
+        cb.type = 'checkbox'
+        cb.id = id
+        cb.value = n.title
+        const text = document.createElement('span')
+        text.textContent = n.label ? `${n.title} — ${n.label}` : n.title
+        label.append(cb, text)
+        col.append(label)
+      }
+      return col
     })
   )
 }
