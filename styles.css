@@ -33,6 +33,49 @@
   :root:not([data-theme='light']) .nello-logo-dark { display: block; }
 }
 
+/* Button contrast tuned to the muze palette (Nello theme override). The DS
+   defaults (grey-blue default, white-on-muted support, white text on the
+   accent in dark mode) have poor contrast under theme.css. muze tokens flip
+   per theme: --muze-accent is dark red on light, light red on dark, and
+   --muze-button-ink is the matching readable ink. */
+.ds-button {
+  --ds-button-bg-color: transparent;
+  --ds-button-border: 1px solid var(--muze-line);
+  color: var(--muze-ink);
+}
+.ds-button:hover,
+.ds-button:focus-visible {
+  background-color: var(--muze-soft);
+}
+.ds-button-primary,
+.ds-button-primary:hover,
+.ds-button-primary:focus-visible {
+  background-color: var(--muze-accent);
+  color: var(--muze-button-ink);
+  border-color: var(--muze-accent);
+  text-shadow: none;
+}
+.ds-button-support,
+.ds-button-support:hover,
+.ds-button-support:focus-visible {
+  background-color: var(--muze-soft);
+  color: var(--muze-ink);
+  border-color: var(--muze-line);
+  text-shadow: none;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--muze-accent);
+  outline-offset: 2px;
+}
+
 .nello-niveau-checks {
   display: flex;
   flex-wrap: wrap;
