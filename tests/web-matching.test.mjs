@@ -9,7 +9,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { matchKerndoelen, availableNiveaus } from '../matching.mjs'
+import { matchKerndoelen, availableNiveaus, kerndoelUrl, OPENDATA_API_BASE } from '../matching.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const entities = JSON.parse(fs.readFileSync(path.join(root, 'data/kerndoelen.json'), 'utf8'))
@@ -59,6 +59,17 @@ check('niveau filter po: every hit has niveau po', poHits.length > 0 && poHits.e
 check('niveau filter bb vwo: every hit has niveau bb vwo', bbVwoHits.length > 0 && bbVwoHits.every((h) => h.niveau.includes('bb vwo')))
 check('multi-niveau po+bb vwo returns hits with either niveau', poAndVwo.length > 0 && poAndVwo.every((h) => h.niveau.includes('po') || h.niveau.includes('bb vwo')))
 check('niveau filter changes the result set', new Set(poHits.map((h) => h.id)).size !== new Set(bbVwoHits.map((h) => h.id)).size || poHits[0]?.id !== bbVwoHits[0]?.id)
+
+// Opendata links: every bundled kerndoel must have a uuid so the displayed
+// link can be built; URL is pure string construction — no network calls here.
+check('every bundled kerndoel has a uuid id', entities.every((e) => /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(e.id)))
+check(
+  'kerndoelUrl builds the api/v1 uuid URL',
+  OPENDATA_API_BASE === 'https://opendata.slo.nl/curriculum/api/v1' &&
+    kerndoelUrl({ id: 'fc5fe6a9-5b81-411c-867f-8da52c919fcc' }) ===
+      'https://opendata.slo.nl/curriculum/api/v1/uuid/fc5fe6a9-5b81-411c-867f-8da52c919fcc' &&
+    kerndoelUrl({}) === null
+)
 
 if (failed) {
   console.error(`${failed} check(s) failed`)

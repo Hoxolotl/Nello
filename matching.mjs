@@ -125,3 +125,11 @@ export function availableNiveaus(entities) {
   }
   return [...seen].sort(order).map((title) => ({ title, label: labels[title] }))
 }
+
+// Official SLO opendata API base; each kerndoel links to its uuid resource.
+// (URL pattern confirmed from curriculum-restapi-dev tests; not fetched here.)
+export const OPENDATA_API_BASE = 'https://opendata.slo.nl/curriculum/api/v1'
+
+export function kerndoelUrl(entity) {
+  return entity?.id ? `${OPENDATA_API_BASE}/uuid/${entity.id}` : null
+}

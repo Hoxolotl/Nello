@@ -2,7 +2,7 @@
 // shared matching module. All state lives in localStorage under STORAGE_KEY;
 // nothing leaves the browser.
 
-import { matchKerndoelen, availableNiveaus } from './matching.mjs'
+import { matchKerndoelen, availableNiveaus, kerndoelUrl } from './matching.mjs'
 
 const STORAGE_KEY = 'nello.v1.projects'
 
@@ -108,7 +108,13 @@ function renderPending() {
       const body = document.createElement('div')
       const title = document.createElement('span')
       title.className = 'prefix'
-      title.textContent = `${m.prefix} — ${m.kerndoelLabel ?? m.title ?? ''}`
+      const link = document.createElement('a')
+      link.href = kerndoelUrl(m) ?? '#'
+      link.target = '_blank'
+      link.rel = 'noopener noreferrer'
+      link.title = 'Bekijk dit kerndoel in de SLO opendata API'
+      link.textContent = m.prefix
+      title.append(link, document.createTextNode(` — ${m.kerndoelLabel ?? m.title ?? ''}`))
       const meta = document.createElement('div')
       meta.className = 'meta'
       meta.textContent = [m.vak, m.domein, (m.niveau ?? []).join(', ')].filter(Boolean).join(' · ')
@@ -156,7 +162,12 @@ function renderSaved() {
       for (const m of p.matches) {
         const li = document.createElement('li')
         if (m.confirmed) li.className = 'confirmed'
-        li.textContent = `${m.prefix} — ${m.kerndoelLabel ?? m.title ?? ''}`
+        const link = document.createElement('a')
+        link.href = kerndoelUrl(m) ?? '#'
+        link.target = '_blank'
+        link.rel = 'noopener noreferrer'
+        link.textContent = m.prefix
+        li.append(link, document.createTextNode(` — ${m.kerndoelLabel ?? m.title ?? ''}`))
         ul.append(li)
       }
       const del = document.createElement('button')
