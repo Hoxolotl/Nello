@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nello — prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Nello <span class="tag">prototype</span></h1>
+      <p class="subtitle">
+        Beschrijf je project, dan sucht de AI uit welke kerndoelen erbij passen.
+        Alles blijft in je eigen browser (localStorage). Nog geen accounts, nog geen echte AI.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>1. Kies je AI</h2>
+        <label for="ai-select">AI:</label>
+        <select id="ai-select">
+          <option value="handmatig" selected>Handmatige selectie (nog geen AI)</option>
+          <option value="vibe-cli">Vibe via CLI (later)</option>
+          <option value="eigen-ai">Eigen AI (later)</option>
+        </select>
+      </section>
+
+      <section class="card">
+        <h2>2. Beschrijf je project</h2>
+        <textarea id="description" rows="6" placeholder="Bijvoorbeeld: ik ga een week lang de temperatuur van een vijver meten…"></textarea>
+        <div class="row">
+          <button id="load-example" type="button">Laad voorbeeld (vijvertemperatuur)</button>
+          <button id="match" type="button">Vind passende kerndoelen</button>
+        </div>
+      </section>
+
+      <section class="card" id="results-card" hidden>
+        <h2>3. Gevonden kerndoelen</h2>
+        <p class="hint">Vink aan welke kerndoelen echt passen. Dit wordt lokaal opgeslagen.</p>
+        <ul id="results" class="matches"></ul>
+        <button id="save" type="button">Sla resultaat op</button>
+      </section>
+
+      <section class="card">
+        <h2>Opgeslagen projecten</h2>
+        <div class="row">
+          <button id="clear-all" type="button">Wis alles</button>
+        </div>
+        <div id="saved"></div>
+      </section>
+    </main>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

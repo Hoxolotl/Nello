@@ -1,0 +1,15 @@
+@prefix sd: <https://muze.nl/ns/spiral-developer#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix project: <https://github.com/Hoxolotl/Nello#> .
+
+project:IMP-20261210-P9JHG-12
+    a sd:Implementation ;
+    dcterms:identifier "IMP-20261210-P9JHG-12" ;
+    sd:repositoryPath ".spiral/implementations/IMP-20261210-P9JHG-12.ttl" ;
+    sd:status sd:Active ;
+    sd:implementationLocation "index.html, app.js, matching.mjs, data/kerndoelen.json" ;
+    sd:derivedFrom [
+        a sd:ArtifactReference ;
+        sd:artifact project:REQ-20261210-P9JHG-11 ;
+        sd:gitCommit "e015201da3a19e9bfe20ce5ce0886892c5a2f0ed"
+    ] .

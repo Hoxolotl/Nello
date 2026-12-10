@@ -1,0 +1,98 @@
+:root {
+  color-scheme: light;
+  --ink: #1c2733;
+  --muted: #5b6b7b;
+  --line: #d8e0e8;
+  --accent: #2563eb;
+  --card: #ffffff;
+  --bg: #f4f6f9;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+header {
+  padding: 1.5rem 2rem 0.5rem;
+}
+
+h1 { margin: 0; font-size: 1.6rem; }
+.tag {
+  font-size: 0.7rem;
+  vertical-align: middle;
+  background: var(--accent);
+  color: #fff;
+  border-radius: 4px;
+  padding: 0.15rem 0.45rem;
+}
+.subtitle { color: var(--muted); max-width: 46rem; }
+
+main {
+  padding: 1rem 2rem 3rem;
+  display: grid;
+  gap: 1rem;
+  max-width: 60rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.card h2 { margin-top: 0; font-size: 1.1rem; }
+
+label { margin-right: 0.5rem; }
+
+select, textarea {
+  width: 100%;
+  font: inherit;
+  padding: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+textarea { resize: vertical; margin-top: 0.5rem; }
+
+.row { display: flex; gap: 0.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
+
+button {
+  font: inherit;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+button#load-example, button#clear-all {
+  background: #fff;
+  color: var(--accent);
+}
+
+.hint { color: var(--muted); font-size: 0.9rem; }
+
+.matches { list-style: none; padding: 0; margin: 0 0 0.75rem; }
+.matches li {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.5rem;
+}
+.matches .prefix { font-weight: 600; margin-right: 0.5rem; }
+.matches .meta { color: var(--muted); font-size: 0.85rem; }
+.matches .kw { color: var(--muted); font-size: 0.8rem; }
+
+.saved-project {
+  border-top: 1px solid var(--line);
+  padding: 0.75rem 0;
+}
+.saved-project .desc { white-space: pre-wrap; }
+.saved-project ul { padding-left: 1.25rem; }
+.saved-project .confirmed { text-decoration: line-through; color: var(--muted); }
