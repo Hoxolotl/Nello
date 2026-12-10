@@ -14,6 +14,13 @@
   justify-self: end;
   line-height: 0;
 }
+/* Header with brand + logo + theme toggle: brand left, logo and toggle right. */
+.muze-header-inner:has(.muze-theme-toggle) {
+  grid-template-columns: auto 1fr auto;
+}
+.muze-theme-toggle {
+  justify-self: end;
+}
 .nello-muze-logo img {
   height: calc(2 * var(--ds-line-height));
   width: auto;
