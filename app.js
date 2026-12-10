@@ -10,6 +10,7 @@ const els = {
   ai: document.getElementById('ai-select'),
   description: document.getElementById('description'),
   match: document.getElementById('match'),
+  loader: document.getElementById('loader'),
   niveauChecks: document.getElementById('niveau-checks'),
   resultsCard: document.getElementById('results-card'),
   results: document.getElementById('results'),
@@ -75,12 +76,17 @@ async function loadExample(path) {
   els.description.value = (await res.text()).trim()
 }
 
-function onMatch() {
+async function onMatch() {
   const description = els.description.value.trim()
   if (!description) {
     els.description.focus()
     return
   }
+  els.match.disabled = true
+  els.loader.hidden = false
+  els.resultsCard.hidden = true
+  // Deliberate ~2s UX delay with loader before results appear.
+  await new Promise((resolve) => setTimeout(resolve, 2000))
   pendingMatches = matchKerndoelen(entities, description, { limit: 25, niveaus: selectedNiveaus() }).map((m) => ({
     id: m.id,
     prefix: m.prefix,
@@ -92,6 +98,8 @@ function onMatch() {
     matchedKeywords: m.matchedKeywords,
     confirmed: false,
   }))
+  els.loader.hidden = true
+  els.match.disabled = false
   renderPending()
 }
 

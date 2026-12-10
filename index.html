@@ -71,9 +71,12 @@
           <p>Kies één of meer niveaus — alleen kerndoelen van de gekozen niveaus worden getoond. Geen niveau gekozen = alle niveaus.</p>
         </div>
         <div id="niveau-checks" class="nello-niveau-checks"></div>
-        <div class="ds-form-buttons ds-space-horizontal">
+        <div class="ds-form-buttons ds-space-horizontal nello-match-row">
           <button id="match" type="button" class="ds-button ds-button-primary">Vind passende kerndoelen</button>
         </div>
+        <p id="loader" class="nello-loader" hidden>
+          <span class="nello-spinner" aria-hidden="true"></span>Bezig met kerndoelen zoeken…
+        </p>
       </section>
 
       <section class="muze-section" id="results-card" aria-labelledby="results-title" hidden>

@@ -31,6 +31,34 @@
   flex-wrap: wrap;
   gap: var(--ds-space-d2) var(--ds-space);
 }
+
+/* Space between the niveau checkboxes and the match button below them. */
+.nello-match-row {
+  margin-top: var(--ds-space-x2);
+}
+
+.nello-loader {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-d2);
+  margin: var(--ds-space-d2) 0 0;
+  color: var(--muze-muted);
+  font-family: var(--muze-sans);
+  font-size: 0.9rem;
+}
+.nello-loader[hidden] { display: none; }
+.nello-spinner {
+  width: 1em;
+  height: 1em;
+  border: 2px solid var(--muze-line);
+  border-top-color: var(--muze-accent);
+  border-radius: 50%;
+  animation: nello-spin 0.8s linear infinite;
+}
+@keyframes nello-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .nello-spinner { animation: none; }
+}
 .nello-niveau-check {
   display: inline-flex;
   align-items: baseline;
