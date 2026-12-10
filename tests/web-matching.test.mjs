@@ -9,7 +9,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { matchKerndoelen } from '../matching.mjs'
+import { matchKerndoelen, availableNiveaus } from '../matching.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const entities = JSON.parse(fs.readFileSync(path.join(root, 'data/kerndoelen.json'), 'utf8'))
@@ -46,6 +46,19 @@ check(
   volcano30Ids.has('332d79af-df79-4fd2-b151-9ff22f0ec074') && // Kerndoel 30: natuur-/scheikundige verschijnselen
     volcano30Ids.has('c31a9633-362f-43c6-bbb5-76fda0c3d08d') // Kerndoel 31: domein "Scheikundige verschijnselen"
 )
+
+// Niveau selection (section "3. Kies je niveau"): available niveaus come from
+// the bundled data; a selection restricts results to entities of those niveaus.
+const niveaus = availableNiveaus(entities).map((n) => n.title)
+check('available niveaus include po and ob vwo (from the database)', niveaus.includes('po') && niveaus.includes('ob vwo'))
+const pondDesc = fs.readFileSync(path.join(root, 'tests/descriptions/pond-temperature.md'), 'utf8')
+const poHits = matchKerndoelen(entities, pondDesc, { limit: 25, niveaus: ['po'] })
+const bbVwoHits = matchKerndoelen(entities, pondDesc, { limit: 25, niveaus: ['bb vwo'] })
+const poAndVwo = matchKerndoelen(entities, pondDesc, { limit: 25, niveaus: ['po', 'bb vwo'] })
+check('niveau filter po: every hit has niveau po', poHits.length > 0 && poHits.every((h) => h.niveau.includes('po')))
+check('niveau filter bb vwo: every hit has niveau bb vwo', bbVwoHits.length > 0 && bbVwoHits.every((h) => h.niveau.includes('bb vwo')))
+check('multi-niveau po+bb vwo returns hits with either niveau', poAndVwo.length > 0 && poAndVwo.every((h) => h.niveau.includes('po') || h.niveau.includes('bb vwo')))
+check('niveau filter changes the result set', new Set(poHits.map((h) => h.id)).size !== new Set(bbVwoHits.map((h) => h.id)).size || poHits[0]?.id !== bbVwoHits[0]?.id)
 
 if (failed) {
   console.error(`${failed} check(s) failed`)

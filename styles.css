@@ -26,6 +26,21 @@
   :root:not([data-theme='light']) .nello-logo-dark { display: block; }
 }
 
+.nello-niveau-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ds-space-d2) var(--ds-space);
+}
+.nello-niveau-check {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--ds-space-d4);
+  font-family: var(--muze-sans);
+  font-size: 0.9rem;
+  margin: 0;
+  cursor: pointer;
+}
+
 .nello-matches {
   list-style: none;
   padding: 0;

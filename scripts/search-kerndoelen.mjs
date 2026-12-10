@@ -94,6 +94,10 @@ function collectFoKerndoelen(data) {
     const vak = Array.isArray(set.Vakleergebied) ? set.Vakleergebied[0] : set.Vakleergebied
     const vakTitle = vak?.title ?? null
     const niveau = Array.isArray(vak?.Niveau) ? vak.Niveau.map((n) => n.title ?? n.description).filter(Boolean) : []
+    const niveauLabels = {}
+    if (Array.isArray(vak?.Niveau)) {
+      for (const n of vak.Niveau) if (n?.title && n?.description) niveauLabels[n.title] = n.description
+    }
     const domeinen = Array.isArray(set.FoDomein) ? set.FoDomein : set.FoDomein ? [set.FoDomein] : []
     for (const domein of domeinen) {
       const kernzinnen = Array.isArray(domein.FoKernzin) ? domein.FoKernzin : domein.FoKernzin ? [domein.FoKernzin] : []
@@ -104,6 +108,7 @@ function collectFoKerndoelen(data) {
         const existing = byId.get(kz.id)
         if (existing) {
           for (const n of niveau) if (!existing.niveau.includes(n)) existing.niveau.push(n)
+          Object.assign(existing.niveauLabels, niveauLabels)
           if (!existing.vak && vakTitle) existing.vak = vakTitle
           continue
         }
@@ -118,6 +123,7 @@ function collectFoKerndoelen(data) {
           set: set.title ?? null,
           domein: domein.title ?? null,
           niveau,
+          niveauLabels,
           text: blob.join('\n'),
         })
       }

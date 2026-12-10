@@ -84,10 +84,14 @@ export function extractTerms(text) {
   return [...terms]
 }
 
-export function matchKerndoelen(entities, description, { limit = 25 } = {}) {
+export function matchKerndoelen(entities, description, { limit = 25, niveaus = null } = {}) {
   const terms = extractTerms(description)
+  // Niveau filter: when a non-empty selection is given, only entities whose
+  // niveau list intersects the selection are considered.
+  const niveauSet = niveaus ? new Set(niveaus) : null
+  const scoped = niveauSet?.size ? entities.filter((e) => (e.niveau ?? []).some((n) => niveauSet.has(n))) : entities
   const hits = []
-  for (const entity of entities) {
+  for (const entity of scoped) {
     const haystack = normalize(entity.text ?? '')
     if (!haystack) continue
     const matched = terms.filter((t) => haystack.includes(t))
@@ -97,4 +101,27 @@ export function matchKerndoelen(entities, description, { limit = 25 } = {}) {
   }
   hits.sort((a, b) => b.score - a.score || String(a.prefix).localeCompare(String(b.prefix)))
   return hits.slice(0, limit)
+}
+
+// All niveau values available in the bundled data, in a sensible display
+// order (po/fase/ob/bb first, then so/vso, then the rest alphabetically).
+const NIVEAU_ORDER = ['po', 'fase 1', 'fase 2', 'fase 3', 'fase 4', 'fase 5', 'ob vo', 'ob vmbo', 'ob vmbo bb', 'ob vmbo kb', 'ob vmbo gl', 'ob vmbo tl', 'ob havo', 'ob vwo', '3 h/v', 'bb vmbo', 'bb vmbo bb', 'bb vmbo kb', 'bb vmbo gl', 'bb vmbo tl', 'bb havo', 'bb vwo', 'so', 'so nl/ml', 'so zml/mb', 'vso', 'vso vo', 'vso am', 'vso db', 'pro']
+
+export function availableNiveaus(entities) {
+  const labels = {}
+  const seen = new Set()
+  for (const e of entities) {
+    for (const n of e.niveau ?? []) {
+      if (seen.has(n)) continue
+      seen.add(n)
+      labels[n] = e.niveauLabels?.[n] ?? null
+    }
+  }
+  const order = (a, b) => {
+    const ia = NIVEAU_ORDER.indexOf(a)
+    const ib = NIVEAU_ORDER.indexOf(b)
+    if (ia !== -1 || ib !== -1) return (ia === -1 ? 999 : ia) - (ib === -1 ? 999 : ib)
+    return a.localeCompare(b)
+  }
+  return [...seen].sort(order).map((title) => ({ title, label: labels[title] }))
 }

@@ -2,7 +2,7 @@
 // shared matching module. All state lives in localStorage under STORAGE_KEY;
 // nothing leaves the browser.
 
-import { matchKerndoelen } from './matching.mjs'
+import { matchKerndoelen, availableNiveaus } from './matching.mjs'
 
 const STORAGE_KEY = 'nello.v1.projects'
 
@@ -11,6 +11,7 @@ const els = {
   description: document.getElementById('description'),
   loadExample: document.getElementById('load-example'),
   match: document.getElementById('match'),
+  niveauChecks: document.getElementById('niveau-checks'),
   resultsCard: document.getElementById('results-card'),
   results: document.getElementById('results'),
   save: document.getElementById('save'),
@@ -36,11 +37,36 @@ function storeProjects(projects) {
 async function init() {
   const res = await fetch('data/kerndoelen.json')
   entities = await res.json()
+  renderNiveauChecks()
   els.loadExample.addEventListener('click', loadExample)
   els.match.addEventListener('click', onMatch)
   els.save.addEventListener('click', onSave)
   els.clearAll.addEventListener('click', onClearAll)
   renderSaved()
+}
+
+function renderNiveauChecks() {
+  const niveaus = availableNiveaus(entities)
+  els.niveauChecks.replaceChildren(
+    ...niveaus.map((n) => {
+      const id = `niveau-${n.title.replace(/[^a-z0-9]+/gi, '-')}`
+      const label = document.createElement('label')
+      label.className = 'nello-niveau-check'
+      label.htmlFor = id
+      const cb = document.createElement('input')
+      cb.type = 'checkbox'
+      cb.id = id
+      cb.value = n.title
+      const text = document.createElement('span')
+      text.textContent = n.label ? `${n.title} — ${n.label}` : n.title
+      label.append(cb, text)
+      return label
+    })
+  )
+}
+
+function selectedNiveaus() {
+  return [...els.niveauChecks.querySelectorAll('input:checked')].map((cb) => cb.value)
 }
 
 async function loadExample() {
@@ -54,7 +80,7 @@ function onMatch() {
     els.description.focus()
     return
   }
-  pendingMatches = matchKerndoelen(entities, description, { limit: 25 }).map((m) => ({
+  pendingMatches = matchKerndoelen(entities, description, { limit: 25, niveaus: selectedNiveaus() }).map((m) => ({
     id: m.id,
     prefix: m.prefix,
     kerndoelLabel: m.kerndoelLabel,
@@ -104,6 +130,7 @@ function onSave() {
     id: crypto.randomUUID(),
     ai: els.ai.value,
     description,
+    niveaus: selectedNiveaus(),
     createdAt: new Date().toISOString(),
     matches: pendingMatches,
   })
@@ -121,7 +148,7 @@ function renderSaved() {
       div.className = 'saved-project'
       const head = document.createElement('div')
       head.className = 'meta'
-      head.textContent = `${new Date(p.createdAt).toLocaleString('nl-NL')} · AI: ${p.ai}`
+      head.textContent = `${new Date(p.createdAt).toLocaleString('nl-NL')} · AI: ${p.ai} · niveau: ${p.niveaus?.length ? p.niveaus.join(', ') : 'alle'}`
       const desc = document.createElement('p')
       desc.className = 'desc'
       desc.textContent = p.description
