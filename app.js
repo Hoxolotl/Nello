@@ -5,6 +5,9 @@
 import { matchKerndoelen, availableNiveaus, kerndoelUrl } from './matching.mjs'
 
 const STORAGE_KEY = 'nello.v1.projects'
+// All SLO opendata links open in one shared new tab (named target), not a new
+// tab per link.
+const SLO_LINK_TARGET = 'slo-opendata'
 
 const els = {
   ai: document.getElementById('ai-select'),
@@ -119,7 +122,7 @@ function renderPending() {
       title.className = 'prefix'
       const link = document.createElement('a')
       link.href = kerndoelUrl(m) ?? '#'
-      link.target = '_blank'
+      link.target = SLO_LINK_TARGET
       link.rel = 'noopener noreferrer'
       link.title = 'Bekijk dit kerndoel in de SLO opendata API'
       link.textContent = m.prefix
@@ -173,7 +176,7 @@ function renderSaved() {
         if (m.confirmed) li.className = 'confirmed'
         const link = document.createElement('a')
         link.href = kerndoelUrl(m) ?? '#'
-        link.target = '_blank'
+        link.target = SLO_LINK_TARGET
         link.rel = 'noopener noreferrer'
         link.textContent = m.prefix
         li.append(link, document.createTextNode(` — ${m.kerndoelLabel ?? m.title ?? ''}`))
