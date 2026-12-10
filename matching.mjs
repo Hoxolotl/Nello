@@ -127,8 +127,13 @@ export function availableNiveaus(entities) {
 }
 
 // Official SLO opendata API base; each kerndoel links to its uuid resource.
-// (URL pattern confirmed from curriculum-restapi-dev tests; not fetched here.)
-export const OPENDATA_API_BASE = 'https://opendata.slo.nl/curriculum/api/v1'
+// The public API is year-versioned: /curriculum/<year>/api/v1/uuid/<id>
+// (curriculum-rest-api's own default is .../curriculum/2024/api/; the current
+// 2026 dataset is served under /curriculum/2026/api/v1/ — verified by the
+// human against uuid 505b940f-c07c-482d-aa16-3263b1580223, a FoDoelzin whose
+// text matches). The unversioned /curriculum/api/v1/ base we used before was
+// wrong. Remote API is not fetched from here.
+export const OPENDATA_API_BASE = 'https://opendata.slo.nl/curriculum/2026/api/v1'
 
 export function kerndoelUrl(entity) {
   return entity?.id ? `${OPENDATA_API_BASE}/uuid/${entity.id}` : null

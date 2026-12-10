@@ -64,10 +64,10 @@ check('niveau filter changes the result set', new Set(poHits.map((h) => h.id)).s
 // link can be built; URL is pure string construction — no network calls here.
 check('every bundled kerndoel has a uuid id', entities.every((e) => /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(e.id)))
 check(
-  'kerndoelUrl builds the api/v1 uuid URL',
-  OPENDATA_API_BASE === 'https://opendata.slo.nl/curriculum/api/v1' &&
+  'kerndoelUrl builds the year-versioned api uuid URL',
+  OPENDATA_API_BASE === 'https://opendata.slo.nl/curriculum/2026/api/v1' &&
     kerndoelUrl({ id: 'fc5fe6a9-5b81-411c-867f-8da52c919fcc' }) ===
-      'https://opendata.slo.nl/curriculum/api/v1/uuid/fc5fe6a9-5b81-411c-867f-8da52c919fcc' &&
+      'https://opendata.slo.nl/curriculum/2026/api/v1/uuid/fc5fe6a9-5b81-411c-867f-8da52c919fcc' &&
     kerndoelUrl({}) === null
 )
 
