@@ -7,6 +7,25 @@
   color: var(--muze-muted);
 }
 
+/* muze logo (vendored from muze-nl brand/muze-logo-bundle/svg, see
+   assets/logo/README.md): black lettering on light, white on dark — the same
+   theme selectors assets/theme.css uses. */
+.nello-muze-logo {
+  justify-self: end;
+  line-height: 0;
+}
+.nello-muze-logo img {
+  height: calc(2 * var(--ds-line-height));
+  width: auto;
+}
+.nello-logo-dark { display: none; }
+:root[data-theme='dark'] .nello-logo-light { display: none; }
+:root[data-theme='dark'] .nello-logo-dark { display: block; }
+@media not all and (prefers-color-scheme: light) {
+  :root:not([data-theme='light']) .nello-logo-light { display: none; }
+  :root:not([data-theme='light']) .nello-logo-dark { display: block; }
+}
+
 .nello-matches {
   list-style: none;
   padding: 0;
