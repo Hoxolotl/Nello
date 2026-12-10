@@ -1,98 +1,58 @@
-:root {
-  color-scheme: light;
-  --ink: #1c2733;
-  --muted: #5b6b7b;
-  --line: #d8e0e8;
-  --accent: #2563eb;
-  --card: #ffffff;
-  --bg: #f4f6f9;
+/* Nello-specific compositions on top of the vendored The DS + muze.css
+   (assets/the-ds.css, assets/muze.css) and the muze palette (assets/theme.css).
+   Load order matches the muze-nl sites: the-ds.css, muze.css, styles.css, theme.css. */
+
+.nello-intro {
+  max-width: 68ch;
+  color: var(--muze-muted);
 }
 
-* { box-sizing: border-box; }
-
-body {
-  margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  background: var(--bg);
-  color: var(--ink);
+.nello-matches {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--ds-space);
+}
+.nello-matches li {
+  display: flex;
+  gap: var(--ds-space-d2);
+  align-items: baseline;
+  padding: var(--ds-space-d2) 0;
+  border-bottom: 1px solid var(--muze-line);
+}
+.nello-matches .prefix {
+  font-weight: 700;
+}
+.nello-matches .meta {
+  color: var(--muze-muted);
+  font-family: var(--muze-sans);
+  font-size: 0.82rem;
+}
+.nello-matches .kw {
+  color: var(--muze-muted);
+  font-family: var(--muze-sans);
+  font-size: 0.78rem;
 }
 
-header {
-  padding: 1.5rem 2rem 0.5rem;
+.nello-saved .saved-project {
+  padding: var(--ds-space) 0;
+  border-bottom: 1px solid var(--muze-line);
 }
-
-h1 { margin: 0; font-size: 1.6rem; }
-.tag {
-  font-size: 0.7rem;
-  vertical-align: middle;
-  background: var(--accent);
-  color: #fff;
-  border-radius: 4px;
-  padding: 0.15rem 0.45rem;
+.nello-saved .saved-project .meta {
+  color: var(--muze-muted);
+  font-family: var(--muze-sans);
+  font-size: 0.82rem;
 }
-.subtitle { color: var(--muted); max-width: 46rem; }
-
-main {
-  padding: 1rem 2rem 3rem;
-  display: grid;
-  gap: 1rem;
-  max-width: 60rem;
+.nello-saved .saved-project .desc {
+  white-space: pre-wrap;
+  max-width: 68ch;
 }
-
-.card {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 8px;
-  padding: 1rem 1.25rem;
+.nello-saved .saved-project ul {
+  padding-left: var(--ds-space);
 }
-
-.card h2 { margin-top: 0; font-size: 1.1rem; }
-
-label { margin-right: 0.5rem; }
-
-select, textarea {
-  width: 100%;
-  font: inherit;
-  padding: 0.5rem;
-  border: 1px solid var(--line);
-  border-radius: 6px;
+.nello-saved .saved-project .confirmed {
+  text-decoration: line-through;
+  color: var(--muze-muted);
 }
-
-textarea { resize: vertical; margin-top: 0.5rem; }
-
-.row { display: flex; gap: 0.5rem; margin-top: 0.75rem; flex-wrap: wrap; }
-
-button {
-  font: inherit;
-  padding: 0.5rem 0.9rem;
-  border: 1px solid var(--accent);
-  background: var(--accent);
-  color: #fff;
-  border-radius: 6px;
-  cursor: pointer;
+.nello-saved .saved-project button {
+  margin-top: var(--ds-space-d2);
 }
-button#load-example, button#clear-all {
-  background: #fff;
-  color: var(--accent);
-}
-
-.hint { color: var(--muted); font-size: 0.9rem; }
-
-.matches { list-style: none; padding: 0; margin: 0 0 0.75rem; }
-.matches li {
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 0.5rem 0.75rem;
-  margin-bottom: 0.5rem;
-}
-.matches .prefix { font-weight: 600; margin-right: 0.5rem; }
-.matches .meta { color: var(--muted); font-size: 0.85rem; }
-.matches .kw { color: var(--muted); font-size: 0.8rem; }
-
-.saved-project {
-  border-top: 1px solid var(--line);
-  padding: 0.75rem 0;
-}
-.saved-project .desc { white-space: pre-wrap; }
-.saved-project ul { padding-left: 1.25rem; }
-.saved-project .confirmed { text-decoration: line-through; color: var(--muted); }

@@ -1,53 +1,85 @@
 <!doctype html>
-<html lang="nl">
+<html lang="nl" class="ds-darkmode-auto">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Nello — prototype</title>
+    <meta name="color-scheme" content="light dark" />
+    <title>Nello · prototype</title>
+    <meta name="description" content="Nello prototype: beschrijf je project en zie welke kerndoelen passen. Lokaal, zonder accounts." />
+    <link rel="stylesheet" href="assets/the-ds.css" />
+    <link rel="stylesheet" href="assets/muze.css" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="assets/theme.css" />
   </head>
   <body>
-    <header>
-      <h1>Nello <span class="tag">prototype</span></h1>
-      <p class="subtitle">
-        Beschrijf je project, dan sucht de AI uit welke kerndoelen erbij passen.
-        Alles blijft in je eigen browser (localStorage). Nog geen accounts, nog geen echte AI.
-      </p>
+    <a class="muze-skip" href="#main">Naar inhoud</a>
+    <header class="muze-site-header">
+      <div class="muze-shell muze-header-inner">
+        <a class="muze-brand" href="index.html" aria-label="Nello home">
+          <span class="muze-brand-name">nello<span class="muze-brand-dot">.</span></span>
+          <span class="muze-brand-line">project → kerndoelen · prototype</span>
+        </a>
+      </div>
     </header>
 
-    <main>
-      <section class="card">
-        <h2>1. Kies je AI</h2>
-        <label for="ai-select">AI:</label>
-        <select id="ai-select">
-          <option value="handmatig" selected>Handmatige selectie (nog geen AI)</option>
-          <option value="vibe-cli">Vibe via CLI (later)</option>
-          <option value="eigen-ai">Eigen AI (later)</option>
-        </select>
+    <main id="main" class="muze-shell">
+      <section class="muze-section" aria-labelledby="intro-title">
+        <div class="muze-section-heading">
+          <h2 id="intro-title">Beschrijf je project</h2>
+        </div>
+        <p class="nello-intro">
+          Kies een AI, beschrijf je project, en Nello laat zien welke kerndoelen (SLO) erbij passen.
+          Alles blijft in je eigen browser (localStorage) — nog geen accounts, nog geen echte AI.
+        </p>
       </section>
 
-      <section class="card">
-        <h2>2. Beschrijf je project</h2>
-        <textarea id="description" rows="6" placeholder="Bijvoorbeeld: ik ga een week lang de temperatuur van een vijver meten…"></textarea>
-        <div class="row">
-          <button id="load-example" type="button">Laad voorbeeld (vijvertemperatuur)</button>
-          <button id="match" type="button">Vind passende kerndoelen</button>
+      <section class="muze-section" aria-labelledby="ai-title">
+        <div class="muze-section-heading">
+          <h2 id="ai-title">1. Kies je AI</h2>
+        </div>
+        <div class="ds-form-group">
+          <label for="ai-select">AI</label>
+          <select id="ai-select" class="ds-input">
+            <option value="handmatig" selected>Handmatige selectie (nog geen AI)</option>
+            <option value="vibe-cli">Vibe via CLI (later)</option>
+            <option value="eigen-ai">Eigen AI (later)</option>
+          </select>
         </div>
       </section>
 
-      <section class="card" id="results-card" hidden>
-        <h2>3. Gevonden kerndoelen</h2>
-        <p class="hint">Vink aan welke kerndoelen echt passen. Dit wordt lokaal opgeslagen.</p>
-        <ul id="results" class="matches"></ul>
-        <button id="save" type="button">Sla resultaat op</button>
+      <section class="muze-section" aria-labelledby="project-title">
+        <div class="muze-section-heading">
+          <h2 id="project-title">2. Beschrijf je project</h2>
+        </div>
+        <div class="ds-form-group">
+          <label for="description">Projectbeschrijving</label>
+          <textarea id="description" class="ds-textarea" rows="6" placeholder="Bijvoorbeeld: ik ga een week lang de temperatuur van een vijver meten…"></textarea>
+        </div>
+        <div class="ds-form-buttons ds-space-horizontal">
+          <button id="load-example" type="button" class="ds-button ds-button-support">Laad voorbeeld (vijvertemperatuur)</button>
+          <button id="match" type="button" class="ds-button ds-button-primary">Vind passende kerndoelen</button>
+        </div>
       </section>
 
-      <section class="card">
-        <h2>Opgeslagen projecten</h2>
-        <div class="row">
-          <button id="clear-all" type="button">Wis alles</button>
+      <section class="muze-section" id="results-card" aria-labelledby="results-title" hidden>
+        <div class="muze-section-heading">
+          <h2 id="results-title">3. Gevonden kerndoelen</h2>
+          <p>Vink aan welke kerndoelen echt passen — dit wordt lokaal opgeslagen.</p>
         </div>
-        <div id="saved"></div>
+        <ul id="results" class="nello-matches"></ul>
+        <div class="ds-form-buttons">
+          <button id="save" type="button" class="ds-button ds-button-primary">Sla resultaat op</button>
+        </div>
+      </section>
+
+      <section class="muze-section" aria-labelledby="saved-title">
+        <div class="muze-section-heading">
+          <h2 id="saved-title">Opgeslagen projecten</h2>
+        </div>
+        <div class="ds-form-buttons ds-space-horizontal">
+          <button id="clear-all" type="button" class="ds-button ds-button-support">Wis alles</button>
+        </div>
+        <div id="saved" class="nello-saved"></div>
       </section>
     </main>
 

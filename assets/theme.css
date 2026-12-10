@@ -1,0 +1,53 @@
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+  --muze-button-ink: white;
+  --muze-paper: #f2eddf;
+  --muze-paper-rgb: 242 237 223;
+  --muze-ink: #171a20;
+  --muze-muted: #657080;
+  --muze-line: #cfd2d4;
+  --muze-soft: #ece6d8;
+  --muze-accent: #940f20;
+  --muze-accent-dark: #ff9099;
+  --muze-rule: var(--muze-accent);
+  --muze-rule-dark: #ff4252;
+}
+
+@media not all and (prefers-color-scheme: light) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --muze-button-ink: #171a20;
+    --muze-paper: #151515;
+    --muze-paper-rgb: 21 21 21;
+    --muze-ink: #f2eee7;
+    --muze-muted: #aaa9a6;
+    --muze-line: #3a3a38;
+    --muze-soft: #222220;
+    --muze-accent: var(--muze-accent-dark);
+    --muze-rule: var(--muze-rule-dark);
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --muze-button-ink: #171a20;
+  --muze-paper: #151515;
+  --muze-paper-rgb: 21 21 21;
+  --muze-ink: #f2eee7;
+  --muze-muted: #aaa9a6;
+  --muze-line: #3a3a38;
+  --muze-soft: #222220;
+  --muze-accent: var(--muze-accent-dark);
+  --muze-rule: var(--muze-rule-dark);
+}
+
+:root[data-theme='light'] :is(.muze-eyebrow, .muze-label, .muze-contents h2) {
+  font-weight: 700;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) :is(.muze-eyebrow, .muze-label, .muze-contents h2) {
+    font-weight: 700;
+  }
+}
