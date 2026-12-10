@@ -3,8 +3,12 @@
 // curriculum data (JSONTag export of the curriculum-store) for kerndoelen.
 //
 // Usage:
-//   node scripts/search-kerndoelen.mjs --data <curriculum.jsontag> dump [--out file.json]
-//   node scripts/search-kerndoelen.mjs --data <curriculum.jsontag> search --keywords "meten,temperatuur,gemiddelde" [--out file.json]
+//   node scripts/search-kerndoelen.mjs --data <curriculum.jsontag> [--layer flat|fo] dump [--out file.json]
+//   node scripts/search-kerndoelen.mjs --data <curriculum.jsontag> [--layer flat|fo] search --keywords "meten,temperatuur,gemiddelde" [--out file.json]
+//
+// --layer flat (default) searches the flat Kerndoel list (probe layer);
+// --layer fo searches the curriculum-fo kerndoelen (FoKernzin) with
+// vak/domein/set/niveau annotations and FoDoelzin/FoUitwerking text.
 //
 // --data may also be given via the CURRICULUM_DATA env var. The curriculum
 // data is read-only reference data; this script never writes to it.
@@ -64,6 +68,70 @@ function linkId(link) {
   return link?.id ?? null
 }
 
+// Collect the kerndoelen of curriculum-fo (the Fo layer: SLO Wettelijk
+// Curriculum FO — FoSet -> FoDomein -> FoKernzin -> FoDoelzin -> FoUitwerking),
+// annotated with vak/niveau from FoSet.Vakleergebied and domein/set context.
+// The FoDoelzin/FoUitwerking text is included in the searchable blob.
+function collectStrings(obj, acc, seen) {
+  if (!obj || typeof obj !== 'object' || seen.has(obj)) return
+  seen.add(obj)
+  for (const value of Object.values(obj)) {
+    if (typeof value === 'string') acc.push(value)
+    else if (Array.isArray(value)) {
+      for (const item of value) {
+        if (typeof item === 'string') acc.push(item)
+        else collectStrings(item, acc, seen)
+      }
+    } else collectStrings(value, acc, seen)
+  }
+}
+
+function collectFoKerndoelen(data) {
+  const list = data.FoSet
+  const sets = Array.isArray(list) ? list : list ? Object.values(list) : []
+  const byId = new Map()
+  for (const set of sets) {
+    const vak = Array.isArray(set.Vakleergebied) ? set.Vakleergebied[0] : set.Vakleergebied
+    const vakTitle = vak?.title ?? null
+    const niveau = Array.isArray(vak?.Niveau) ? vak.Niveau.map((n) => n.title ?? n.description).filter(Boolean) : []
+    const niveauLabels = {}
+    if (Array.isArray(vak?.Niveau)) {
+      for (const n of vak.Niveau) if (n?.title && n?.description) niveauLabels[n.title] = n.description
+    }
+    const domeinen = Array.isArray(set.FoDomein) ? set.FoDomein : set.FoDomein ? [set.FoDomein] : []
+    for (const domein of domeinen) {
+      const kernzinnen = Array.isArray(domein.FoKernzin) ? domein.FoKernzin : domein.FoKernzin ? [domein.FoKernzin] : []
+      for (const kz of kernzinnen) {
+        if (!kz?.id) continue
+        const blob = []
+        collectStrings({ set: set.title, vak: vakTitle, domein: domein.title, kernzin: kz, doelzinnen: kz.FoDoelzin }, blob, new Set())
+        const existing = byId.get(kz.id)
+        if (existing) {
+          for (const n of niveau) if (!existing.niveau.includes(n)) existing.niveau.push(n)
+          Object.assign(existing.niveauLabels, niveauLabels)
+          if (!existing.vak && vakTitle) existing.vak = vakTitle
+          continue
+        }
+        byId.set(kz.id, {
+          id: kz.id,
+          prefix: `Kerndoel ${kz.prefix ?? ''}`.trim(),
+          type: 'FoKernzin',
+          kerndoelLabel: null,
+          description: kz.description ?? null,
+          title: kz.description ?? kz.title ?? null,
+          vak: vakTitle,
+          set: set.title ?? null,
+          domein: domein.title ?? null,
+          niveau,
+          niveauLabels,
+          text: blob.join('\n'),
+        })
+      }
+    }
+  }
+  return [...byId.values()]
+}
+
 // Build uuid -> {vak, domein} from KerndoelVakleergebied -> KerndoelDomein -> Kerndoel links.
 function buildSubjectMap(data) {
   const map = new Map()
@@ -115,7 +183,8 @@ function main() {
     process.exit(2)
   }
   const data = JSONTag.parse(fs.readFileSync(dataFile, 'utf8'))
-  const entities = collectKerndoelen(data)
+  const layer = args.layer || 'flat'
+  const entities = layer === 'fo' ? collectFoKerndoelen(data) : collectKerndoelen(data)
   let output
   if (mode === 'dump') {
     output = entities
@@ -133,7 +202,7 @@ function main() {
       .filter((e) => e.matched.length)
       .map(({ matched, ...rest }) => ({ ...rest, matchedKeywords: matched }))
   } else {
-    console.error('usage: search-kerndoelen.mjs --data <file> dump|search --keywords "a,b"')
+    console.error('usage: search-kerndoelen.mjs --data <file> [--layer flat|fo] dump|search --keywords "a,b"')
     process.exit(2)
   }
   const json = JSON.stringify(output, null, 2)

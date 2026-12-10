@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "search-kerndoelen": "node --no-node-snapshot scripts/search-kerndoelen.mjs"
+    "search-kerndoelen": "node --no-node-snapshot scripts/search-kerndoelen.mjs",
+    "test": "node tests/web-matching.test.mjs",
+    "serve": "python3 -m http.server 8000"
   },
   "engines": {
     "node": ">=22.0.0"
