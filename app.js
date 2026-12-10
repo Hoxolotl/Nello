@@ -131,7 +131,9 @@ function renderPending() {
       const link = document.createElement('a')
       link.href = kerndoelUrl(m) ?? '#'
       link.target = SLO_LINK_TARGET
-      link.rel = 'noopener noreferrer'
+      // No rel=noopener/noreferrer: those force a fresh tab per click, which
+      // would defeat the shared named target above. opendata.slo.nl is a
+      // trusted read-only source.
       link.title = 'Bekijk dit kerndoel in de SLO opendata API'
       link.textContent = m.prefix
       title.append(link, document.createTextNode(` — ${m.kerndoelLabel ?? m.title ?? ''}`))
@@ -185,7 +187,6 @@ function renderSaved() {
         const link = document.createElement('a')
         link.href = kerndoelUrl(m) ?? '#'
         link.target = SLO_LINK_TARGET
-        link.rel = 'noopener noreferrer'
         link.textContent = m.prefix
         li.append(link, document.createTextNode(` — ${m.kerndoelLabel ?? m.title ?? ''}`))
         ul.append(li)
